@@ -1,5 +1,44 @@
 {
- "items": [],
+ "items": [
+  {
+   "company": "Sanity",
+   "title": "Director, Support Engineering",
+   "url": "https://www.sanity.io/careers/director-support-engineering",
+   "location": "Remote in the US or Europe",
+   "workplace": "Remote",
+   "family": "Product Support",
+   "pay": "",
+   "flags": [],
+   "found": "2026-11-30"
+  },
+  {
+   "company": "GBG",
+   "title": "Director of Solutions Engineering (4036)",
+   "url": "https://apply.workable.com/gbg/jobs/view/7D18B2258B",
+   "location": "Atlanta, United States (Remote)",
+   "workplace": "Remote",
+   "family": "Solution Consulting",
+   "pay": "",
+   "flags": [
+    "strong preference for Atlanta metro candidates"
+   ],
+   "found": "2026-11-30"
+  },
+  {
+   "company": "Tekmetric",
+   "title": "Director, Customer Support",
+   "url": "https://job-boards.greenhouse.io/tekmetric/jobs/5782967004",
+   "location": "Houston, Texas",
+   "workplace": "Hybrid",
+   "family": "Product Support",
+   "pay": "",
+   "flags": [
+    "must be local to Houston area"
+   ],
+   "found": "2026-11-30"
+  }
+ ],
  "last_posted": "2026-11-29",
- "suggest_add": []
+ "suggest_add": [],
+ "updated": "2026-11-30"
 }
