@@ -10,7 +10,8 @@ them to Slack. You never post, message, or apply to anything yourself.
 ## 1. Read the repo
 
 - `titles.yaml`: the title families and patterns. A role must be Director or
-  Head level (not Associate, Assistant or Deputy Director) in Solution
+  Head level (not Associate, Assistant or Deputy Director), or Senior Manager
+  level (Senior Manager / Sr. Manager; not plain Manager), in Solution
   Consulting, Product Support, or Forward Deployed Engineering.
 - `companies.yaml`: the companies to **exclude**.
 - `locations.yaml`: location tiers. Preferred: remote US, or remote/hybrid in
@@ -39,6 +40,11 @@ Run 25 to 40 searches that pair the titles with the job platforms, for example:
 - Also: Head of Presales, Director of Solution Consulting, Director of Value
   Engineering, Director of Product Support, Head of Support, Director of
   Support Engineering.
+- Senior Manager level, about a third of the searches, for example:
+  `site:job-boards.greenhouse.io "Senior Manager, Solutions Engineering"`,
+  `site:jobs.ashbyhq.com "Senior Manager, Technical Support"`,
+  `"Senior Manager, Presales"`, `"Senior Manager, Solutions Consulting"`,
+  `"Senior Manager, Customer Support"`, `"Senior Manager, Forward Deployed"`.
 
 Favor results from the past two weeks. Stop when searches stop turning up
 companies you haven't seen.
@@ -75,6 +81,7 @@ add your verified roles. Format:
       "location": "Remote - US",
       "workplace": "Remote",
       "family": "Solution Consulting",
+      "level": "Director",
       "pay": "$190K–$240K",
       "flags": [],
       "found": "YYYY-MM-DD"
@@ -85,10 +92,13 @@ add your verified roles. Format:
 ```
 
 `family` is one of `Solution Consulting`, `Product Support`, `Forward Deployed`.
+`level` is `Director` (Director or Head titles) or `Senior Manager`; the digest
+lists Senior Manager roles in their own section.
 Put a company in `suggest_add` when you verified 2 or more matching roles there.
 
 Also append a short entry to `state/sweep_log.md`: the date, searches run,
-candidates opened, roles verified, and anything that didn't work.
+candidates opened, roles verified (Director and Senior Manager counts), and
+anything that didn't work.
 
 ## 5. Save
 

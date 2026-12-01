@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Job watch: checks target companies' job boards daily and posts new
-director-level matches to Slack.
+Director/Head and Senior Manager matches to Slack.
 
 Usage:
   python watch.py run [--dry-run] [--rediscover]   daily check
@@ -204,7 +204,7 @@ def read_workday(careers_url):
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     jobs, seen = [], set()
     # Workday boards are large, so only pull postings that mention our leadership words.
-    for query in ("director", "head"):
+    for query in ("director", "head", "senior manager"):
         offset, total = 0, None
         while total is None or offset < min(total, 500):
             data = fetch_json(api, "POST", {"appliedFacets": {}, "limit": 20,
@@ -271,7 +271,7 @@ def read_eightfold(spec):
     """spec 'host|domain', e.g. 'explore.jobs.netflix.net|netflix.com'. Searches leadership words only."""
     host, domain = spec.split("|", 1)
     jobs, seen = [], set()
-    for query in ("director", "head"):
+    for query in ("director", "head", "senior manager"):
         start = 0
         while start < 500:
             data = fetch_json(f"https://{host}/api/apply/v2/jobs?domain={domain}"
@@ -584,18 +584,37 @@ class TitleMatcher:
         if cfg.get("include_vp"):
             lead = f"(?:{lead}|\\bvp\\b|\\bvice president\\b)"
         self.lead = re.compile(lead)
+        sm = cfg.get("senior_manager")
+        self.senior_manager = re.compile(sm) if sm else None
         self.exclude = [re.compile(p) for p in cfg.get("exclude", [])]
         self.families = {name: [re.compile(p) for p in pats]
                          for name, pats in cfg["families"].items()}
 
-    def family(self, title: str) -> str | None:
+    def level(self, title: str) -> str | None:
+        """'director' for Director/Head titles, 'senior_manager' for Senior Manager titles."""
         t = normalize_title(title)
-        if not self.lead.search(t) or any(p.search(t) for p in self.exclude):
+        if any(p.search(t) for p in self.exclude):
             return None
+        if self.lead.search(t):
+            return "director"
+        if self.senior_manager and self.senior_manager.search(t):
+            return "senior_manager"
+        return None
+
+    def match(self, title: str) -> tuple[str, str] | None:
+        """Returns (family, level) for a matching title, else None."""
+        lvl = self.level(title)
+        if not lvl:
+            return None
+        t = normalize_title(title)
         for name, pats in self.families.items():
             if any(p.search(t) for p in pats):
-                return name
+                return name, lvl
         return None
+
+    def family(self, title: str) -> str | None:
+        m = self.match(title)
+        return m[0] if m else None
 
 
 # ---------------------------------------------------------------- discovery
@@ -714,6 +733,8 @@ def diff_matches(matches: list[dict], seen: dict, today: str, checked_companies:
         if rec is None:
             seen[m["id"]] = {"first_seen": today, **{k: m[k] for k in
                              ("company", "title", "url", "family", "location")}}
+            if m.get("level"):
+                seen[m["id"]]["level"] = m["level"]
             new.append(m)
         elif rec.get("closed"):
             rec.pop("closed")  # reposted
@@ -767,6 +788,22 @@ def tier_sections(roles: list[dict], tier_names: list[str], show_outside_us: boo
     return lines
 
 
+def _is_sm(m: dict) -> bool:
+    return str(m.get("level", "")).lower().replace(" ", "_") == "senior_manager"
+
+
+def leveled_sections(roles, tier_names, show_outside_us, contacts=None) -> list[str]:
+    """Director/Head roles by location tier, then Senior Manager roles in their own section."""
+    top = [m for m in roles if not _is_sm(m)]
+    sm = [m for m in roles if _is_sm(m)]
+    lines = tier_sections(top, tier_names, show_outside_us, contacts)
+    if sm:
+        lines.append(f"\n*Senior Manager roles* ({len(sm)})")
+        lines += [l.replace("\n*", "\n_", 1).replace("* (", "_ (", 1) if l.startswith("\n*") else l
+                  for l in tier_sections(sm, tier_names, show_outside_us, contacts)]
+    return lines
+
+
 def build_digest(new, closed, uncovered, failed, checked, baseline, date_label, show_coverage,
                  tier_names=("Matches",), show_outside_us=True, sweep=(), suggestions=(),
                  contacts=None):
@@ -781,12 +818,12 @@ def build_digest(new, closed, uncovered, failed, checked, baseline, date_label, 
     else:
         lines.append(f"Job watch, {date_label}: no new matches on your list ({checked} boards checked)")
 
-    lines += tier_sections(new, list(tier_names), show_outside_us, contacts)
+    lines += leveled_sections(new, list(tier_names), show_outside_us, contacts)
 
     if sweep:
         lines.append(f"\n*Weekly sweep: {len(sweep)} {'role' if len(sweep) == 1 else 'roles'} "
                      f"at companies not on your list*")
-        lines += tier_sections(sweep, list(tier_names), show_outside_us, contacts)
+        lines += leveled_sections(sweep, list(tier_names), show_outside_us, contacts)
     if suggestions:
         lines.append("\n_Worth adding to your list (2+ open roles):_ " + ", ".join(
             _esc(s) for s in suggestions))
@@ -865,9 +902,9 @@ def run(args):
             ok.add(c["name"])
             boards.get(c["name"], {}).pop("broken", None)
             for j in jobs:
-                fam = matcher.family(j["title"])
-                if fam:
-                    matches.append({**j, "company": c["name"], "family": fam})
+                hit = matcher.match(j["title"])
+                if hit:
+                    matches.append({**j, "company": c["name"], "family": hit[0], "level": hit[1]})
 
     # 3. Diff, then add location, pay and flags to the new roles.
     new, closed = diff_matches(matches, seen, today.isoformat(), ok)
@@ -941,6 +978,7 @@ def take_sweep(seen: dict, companies: list[dict], sorter: LocationSorter, today:
             "id": key, "company": item["company"], "title": item["title"], "url": item["url"],
             "location": item.get("location", ""), "family": item.get("family", ""),
             "pay": item.get("pay", ""), "flags": item.get("flags") or [],
+            "level": "senior_manager" if _is_sm(item) else "director",
             "workplace": workplace_label(item.get("workplace"), item.get("location", "")),
         }
         role["tier"] = sorter.tier(role["location"], item.get("workplace"))

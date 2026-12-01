@@ -2,7 +2,8 @@
 
 Checks about 200 target companies' job boards every morning and posts new
 Director and Head-level Solution Consulting, Product Support and Forward
-Deployed Engineering roles to Slack.
+Deployed Engineering roles to Slack, plus Senior Manager roles in the same
+areas in their own section.
 
 ## How it works
 
@@ -60,7 +61,7 @@ companies it couldn't find a board for. After that you only get new postings.
   `workday: https://acme.wd5.myworkdayjobs.com/External`. To pin a board that
   was found under the wrong name, add `board: {ats: greenhouse, slug: acme}`.
 - **Titles:** edit the patterns in `titles.yaml`. Set `include_vp: true` to
-  also catch VP roles.
+  also catch VP roles. Set `senior_manager: ''` to stop listing Senior Manager roles.
 - **Locations:** edit `locations.yaml` to add places or reorder tiers. Set
   `show_outside_us: false` to drop roles outside the US.
 - **Quiet days:** by default you get a short "no new matches" message each day,

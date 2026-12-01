@@ -7,6 +7,10 @@
 leadership: '\b(director|head)\b'
 include_vp: false          # set true to also match "VP of ..." roles
 
+# Second level: Senior Manager roles in the same families. They post in their
+# own section of the digest, below the Director/Head roles. Set to '' to turn off.
+senior_manager: '\bsenior manager\b'
+
 exclude:
   - '\b(associate|assistant|deputy) director\b'
   - '\b(intern|internship)\b'
@@ -34,7 +38,7 @@ families:
     - '\bcustomer support\b'
     - '\bglobal support\b'
     - '\bsupport (services|operations|engineering)\b'
-    - '\b(director|head)( of)? support\b'
+    - '\b(director|head|senior manager)( of)? support\b'
     - '\btechnical services\b'
     - '\bcustomer care\b'
     - '\bescalation'

@@ -36,7 +36,9 @@ SHOULD_MATCH = {
 
 SHOULD_NOT_MATCH = [
     "Solutions Engineer",
-    "Senior Manager, Solutions Consulting",
+    "Manager, Solutions Engineering",
+    "Senior Manager, Product Marketing",
+    "Senior Manager, Sales Support",
     "Associate Director, Technical Support",
     "Director of IT Support",
     "Director, Product Marketing",
@@ -51,6 +53,36 @@ SHOULD_NOT_MATCH = [
 def test_matches():
     for title, fam in SHOULD_MATCH.items():
         assert M.family(title) == fam, title
+
+
+SENIOR_MANAGER = {
+    "Senior Manager, Solutions Consulting": "Solution Consulting",
+    "Sr. Manager, Solutions Engineering": "Solution Consulting",
+    "Senior Manager of Presales, North America": "Solution Consulting",
+    "Senior Manager, Technical Support": "Product Support",
+    "Senior Manager, Support": "Product Support",
+    "Sr Manager - Customer Support Operations": "Product Support",
+    "Senior Manager, Forward Deployed Engineering": "Forward Deployed",
+}
+
+
+def test_levels():
+    for title, fam in SENIOR_MANAGER.items():
+        assert M.match(title) == (fam, "senior_manager"), title
+    assert M.match("Senior Director, Solutions Engineering") == ("Solution Consulting", "director")
+    assert M.match("Head of Support") == ("Product Support", "director")
+
+
+def test_senior_manager_section():
+    roles = [
+        {"company": "A", "title": "Director of Support", "url": "u1", "family": "Product Support",
+         "location": "Remote - US", "tier": 0, "level": "director"},
+        {"company": "B", "title": "Senior Manager, Solutions Engineering", "url": "u2",
+         "family": "Solution Consulting", "location": "Remote - US", "tier": 0, "level": "senior_manager"},
+    ]
+    text = watch.build_digest(roles, [], [], [], 5, False, "Tue Dec 1", False, ["Remote (US) or Colorado"])
+    assert text.index("Director of Support") < text.index("*Senior Manager roles* (1)") < text.index("u2")
+    assert "_Remote (US) or Colorado_ (1)" in text
 
 
 def test_non_matches():
