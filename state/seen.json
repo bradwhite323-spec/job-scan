@@ -10,6 +10,17 @@
   "title": "Head of Customer Support",
   "url": "https://jobs.ashbyhq.com/abridge/ac71d5b4-0cb7-4c32-a0c7-0dca6718b8c5"
  },
+ "ashby:airwallex:6740fbbf-da73-4d34-a0a6-056058bdcff2": {
+  "company": "Airwallex",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "SG - Singapore",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager - Solution Engineering (APAC)",
+  "url": "https://jobs.ashbyhq.com/airwallex/6740fbbf-da73-4d34-a0a6-056058bdcff2"
+ },
  "ashby:airwallex:8f5b5c0d-28c9-4181-82e0-92d06597072b": {
   "company": "Airwallex",
   "family": "Solution Consulting",
@@ -19,6 +30,17 @@
   "tier": 3,
   "title": "Director of Solutions Engineering - EMEA",
   "url": "https://jobs.ashbyhq.com/airwallex/8f5b5c0d-28c9-4181-82e0-92d06597072b"
+ },
+ "ashby:clickhouse:26b657ca-20f4-474a-b832-c567de9fef5a": {
+  "company": "ClickHouse",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "United Kingdom",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solution Architecture - NEMEA",
+  "url": "https://jobs.ashbyhq.com/clickhouse/26b657ca-20f4-474a-b832-c567de9fef5a"
  },
  "ashby:clickhouse:36597a97-9da9-4371-b650-082643860b1c": {
   "closed": "2026-11-06",
@@ -32,6 +54,7 @@
   "url": "https://jobs.ashbyhq.com/clickhouse/36597a97-9da9-4371-b650-082643860b1c"
  },
  "ashby:cohere:14a286d9-e415-4198-8d3b-8e0a7882a5b6": {
+  "closed": "2026-12-02",
   "company": "Cohere",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
@@ -40,6 +63,28 @@
   "tier": 3,
   "title": "Senior Director, Solutions Architecture, APAC",
   "url": "https://jobs.ashbyhq.com/cohere/14a286d9-e415-4198-8d3b-8e0a7882a5b6"
+ },
+ "ashby:crusoe:08d46c47-9fa4-46b5-af0b-89aa8dc289eb": {
+  "company": "Crusoe",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "New York, NY - US",
+  "pay": "$230K\u2013$280K",
+  "tier": 1,
+  "title": "Senior Manager, Solutions Engineering",
+  "url": "https://jobs.ashbyhq.com/Crusoe/08d46c47-9fa4-46b5-af0b-89aa8dc289eb"
+ },
+ "ashby:crusoe:3853c802-62a8-44c2-8fb7-207bd6fe85c7": {
+  "company": "Crusoe",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "San Francisco, CA - US; Bellevue, WA - US",
+  "pay": "$205K\u2013$250K",
+  "tier": 1,
+  "title": "Senior Manager, Customer Support",
+  "url": "https://jobs.ashbyhq.com/Crusoe/3853c802-62a8-44c2-8fb7-207bd6fe85c7"
  },
  "ashby:crusoe:f1bcbca2-2c44-40b5-81e7-2186360efb92": {
   "company": "Crusoe",
@@ -238,6 +283,39 @@
   "title": "Head of Field Engineering",
   "url": "https://jobs.ashbyhq.com/semgrep/f789bb11-98cd-4cb9-ba67-84c5435724d0"
  },
+ "ashby:snowflake:1cc80dac-67af-4e27-9e17-2fb9ecf683f3": {
+  "company": "Snowflake",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "US-CA-Menlo Park; US-IL-Chicago-MSO; US-NY-New York; US-GA-Atlanta; US-WA-Bellevue; US-CO-Denver",
+  "pay": "$188K\u2013$220K",
+  "tier": 0,
+  "title": "Senior Manager, Solution Engineering Enablement",
+  "url": "https://jobs.ashbyhq.com/snowflake/1cc80dac-67af-4e27-9e17-2fb9ecf683f3"
+ },
+ "ashby:snowflake:351a3f36-1d15-415d-8ccf-b006ed99f223": {
+  "company": "Snowflake",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "KR-Seoul",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solution Engineering,  Korea",
+  "url": "https://jobs.ashbyhq.com/snowflake/351a3f36-1d15-415d-8ccf-b006ed99f223"
+ },
+ "ashby:snowflake:5008c8de-ee9b-48d0-bede-b0ed77c67af3": {
+  "company": "Snowflake",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "GB-London",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solution Engineering - Public Sector",
+  "url": "https://jobs.ashbyhq.com/snowflake/5008c8de-ee9b-48d0-bede-b0ed77c67af3"
+ },
  "ashby:snowflake:f607346e-1368-40d1-86bb-994ae0c195f3": {
   "closed": "2026-11-16",
   "company": "Snowflake",
@@ -260,6 +338,28 @@
   "title": "Head of Solution Consulting, Crypto",
   "url": "https://jobs.ashbyhq.com/socure/359ff16b-faa4-4db0-b165-5a09b79c5da4"
  },
+ "ashby:socure:d370b995-9cc0-4e70-964b-d5278af5ea41": {
+  "company": "Socure",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Remote - USA",
+  "pay": "$220K\u2013$250K",
+  "tier": 0,
+  "title": "Senior Manager, Solution Engineering - DocV",
+  "url": "https://jobs.ashbyhq.com/socure/d370b995-9cc0-4e70-964b-d5278af5ea41"
+ },
+ "ashby:temporal:fe3c3ac8-fa60-421c-a58f-97337480605b": {
+  "company": "Temporal",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "director",
+  "location": "United States (Remote)",
+  "pay": "$215K\u2013$283K",
+  "tier": 0,
+  "title": "Director,  Solutions Architecture",
+  "url": "https://jobs.ashbyhq.com/temporal/fe3c3ac8-fa60-421c-a58f-97337480605b"
+ },
  "greenhouse:andurilindustries:5158713007": {
   "closed": "2026-11-06",
   "company": "Anduril",
@@ -270,6 +370,17 @@
   "tier": 2,
   "title": "Head of Integrated Product Support, Tactical Effects",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158713007?gh_jid=5158713007"
+ },
+ "greenhouse:apolloio:6194197004": {
+  "company": "Apollo.io",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Hybrid, Austin; Hybrid, San Francisco; Remote, United States",
+  "pay": "$230K\u2013$280K",
+  "tier": 0,
+  "title": "Senior Manager, Solutions Consulting",
+  "url": "https://job-boards.greenhouse.io/apolloio/jobs/6194197004"
  },
  "greenhouse:attentive:4376219009": {
   "company": "Attentive",
@@ -291,6 +402,28 @@
   "title": "Director, Customer Support",
   "url": "https://c3.ai/job-description/8642819002?gh_jid=8642819002"
  },
+ "greenhouse:calendly:8646568002": {
+  "company": "Calendly",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "director",
+  "location": "Remote",
+  "pay": "$144K\u2013$216K (varies by location)",
+  "tier": 0,
+  "title": "Director, Customer Support",
+  "url": "https://job-boards.greenhouse.io/calendly/jobs/8646568002"
+ },
+ "greenhouse:coreweave:4706080006": {
+  "company": "CoreWeave",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "San Francisco, CA / Bellevue, WA",
+  "pay": "$207K\u2013$275K",
+  "tier": 1,
+  "title": "Senior Manager, Account Solutions Architecture Engaged",
+  "url": "https://coreweave.com/careers/job?4706080006&board=coreweave&gh_jid=4706080006"
+ },
  "greenhouse:coreweave:4706082006": {
   "company": "CoreWeave",
   "family": "Solution Consulting",
@@ -311,6 +444,17 @@
   "title": "Director, Solutions Architecture",
   "url": "https://job-boards.greenhouse.io/coursera/jobs/6265571004"
  },
+ "greenhouse:databricks:7762173002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Georgia; Illinois; New York; North Carolina; Texas",
+  "pay": "$192K\u2013$264K",
+  "tier": 1,
+  "title": "Sr. Manager, Field Engineering - Financial Services (Hunter)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7762173002"
+ },
  "greenhouse:databricks:7879725002": {
   "company": "Databricks",
   "family": "Solution Consulting",
@@ -320,6 +464,17 @@
   "tier": 3,
   "title": "Director, Field Engineering",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7879725002"
+ },
+ "greenhouse:databricks:7914730002": {
+  "company": "Databricks",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Plano, Texas",
+  "pay": "",
+  "tier": 2,
+  "title": "Sr. Manager \u2013 Data & AI Support Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002"
  },
  "greenhouse:databricks:8397552002": {
   "company": "Databricks",
@@ -331,6 +486,17 @@
   "title": "Director, Field Engineering",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8397552002"
  },
+ "greenhouse:databricks:8397554002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Sydney, Australia",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - Enterprise",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8397554002"
+ },
  "greenhouse:databricks:8397558002": {
   "company": "Databricks",
   "family": "Solution Consulting",
@@ -340,6 +506,61 @@
   "tier": 3,
   "title": "Director, Field Engineering",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8397558002"
+ },
+ "greenhouse:databricks:8422798002": {
+  "company": "Databricks",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Mountain View, California; Plano, Texas; San Francisco, California",
+  "pay": "$170K\u2013$275K (varies by location)",
+  "tier": 1,
+  "title": "Senior Manager, Global Premier Support",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8422798002"
+ },
+ "greenhouse:databricks:8583146002": {
+  "company": "Databricks",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Sydney, Australia",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Global Premier Support",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583146002"
+ },
+ "greenhouse:databricks:8586534002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "United States",
+  "pay": "$192K\u2013$264K (varies by location)",
+  "tier": 2,
+  "title": "Sr. Manager, Field Engineering - Real Money Games",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002"
+ },
+ "greenhouse:databricks:8612968002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "United States",
+  "pay": "$172K\u2013$237K",
+  "tier": 2,
+  "title": "Sr. Manager, Field Engineering - Telco",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612968002"
+ },
+ "greenhouse:databricks:8630019002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Bengaluru, India",
+  "pay": "",
+  "tier": 3,
+  "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002"
  },
  "greenhouse:databricks:8662803002": {
   "company": "Databricks",
@@ -351,6 +572,28 @@
   "title": "Director, Field Engineering Emerging Enterprises & Startups",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8662803002"
  },
+ "greenhouse:databricks:8682223002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Sydney, Australia",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - Emerging Enterprise",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8682223002"
+ },
+ "greenhouse:databricks:8732052002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Chicago, Illinois; Connecticut; New Jersey; Remote - New York; Remote - Washington D.C.; San Francisco, California",
+  "pay": "",
+  "tier": 0,
+  "title": "Sr. Manager, Field Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8732052002"
+ },
  "greenhouse:databricks:8739519002": {
   "company": "Databricks",
   "family": "Solution Consulting",
@@ -360,6 +603,83 @@
   "tier": 2,
   "title": "Director, Delivery Solutions Architects - Public Sector",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002"
+ },
+ "greenhouse:databricks:8793863002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "London, United Kingdom",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, AI Forward Deployed Engineering - London",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002"
+ },
+ "greenhouse:databricks:8843888002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "United States",
+  "pay": "$137K\u2013$236K (varies by location)",
+  "tier": 2,
+  "title": "Senior Manager, Field Engineering Enablement \u2013 Scaled Programs and Field Capability",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002"
+ },
+ "greenhouse:databricks:8937360002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Amsterdam, Netherlands",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, AI Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002"
+ },
+ "greenhouse:databricks:8948868002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Stockholm, Sweden",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, AI Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002"
+ },
+ "greenhouse:databricks:8948870002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Munich, Germany",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, AI Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002"
+ },
+ "greenhouse:databricks:8948900002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Paris, France",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, AI Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002"
+ },
+ "greenhouse:datadog:7960450": {
+  "company": "Datadog",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+  "pay": "$248K\u2013$330K",
+  "tier": 0,
+  "title": "Senior Manager, Product Solutions Architecture",
+  "url": "https://careers.datadoghq.com/detail/7960450/?gh_jid=7960450"
  },
  "greenhouse:datadog:8136510": {
   "closed": "2026-11-18",
@@ -434,7 +754,41 @@
   "title": "Senior Director, Global SME Solutions Architecture",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8862046002"
  },
+ "greenhouse:gitlab:8886626002": {
+  "company": "GitLab",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Remote, United States",
+  "pay": "",
+  "tier": 0,
+  "title": "Sr. Manager, Solutions Architect - SMB",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8886626002"
+ },
+ "greenhouse:gitlab:8944779002": {
+  "company": "GitLab",
+  "family": "Product Support",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Remote, United States",
+  "pay": "$126K\u2013$214K",
+  "tier": 0,
+  "title": "Sr. Manager, Support Engineering (Public Sector)",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002"
+ },
+ "greenhouse:gongio:4697442006": {
+  "company": "Gong",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Chicago | New York City",
+  "pay": "$255K\u2013$300K",
+  "tier": 1,
+  "title": "Senior Manager, Solution Engineering",
+  "url": "https://job-boards.greenhouse.io/gongio/jobs/4697442006"
+ },
  "greenhouse:gusto:8144242": {
+  "closed": "2026-12-02",
   "company": "Gusto",
   "family": "Product Support",
   "first_seen": "2026-11-04",
@@ -443,6 +797,28 @@
   "tier": 1,
   "title": "Head of Product, New Customer Experience",
   "url": "https://job-boards.greenhouse.io/gusto/jobs/8144242"
+ },
+ "greenhouse:intercom:8155204": {
+  "company": "Intercom",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "NYC, Remote; San Francisco, California",
+  "pay": "$279K\u2013$333K",
+  "tier": 0,
+  "title": "Senior Manager, Solutions Engineering",
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8155204"
+ },
+ "greenhouse:intercom:8338105": {
+  "company": "Intercom",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Chicago, Illinois",
+  "pay": "$251K\u2013$300K",
+  "tier": 2,
+  "title": "Senior Manager, Solutions Engineering",
+  "url": "https://job-boards.greenhouse.io/intercom/jobs/8338105"
  },
  "greenhouse:intercom:8375211": {
   "company": "Intercom",
@@ -493,6 +869,17 @@
   "tier": 3,
   "title": "Director, Solutions Engineering, EMEA CEE",
   "url": "https://www.okta.com/company/careers/opportunity/8176587?gh_jid=8176587"
+ },
+ "greenhouse:okta:8260224": {
+  "company": "Okta",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC",
+  "pay": "$252K\u2013$347K",
+  "tier": 1,
+  "title": "Senior Manager, Solutions Engineering, Auth0",
+  "url": "https://www.okta.com/company/careers/opportunity/8260224?gh_jid=8260224"
  },
  "greenhouse:revolutionmedicines:8034805003": {
   "closed": "2026-11-27",
@@ -586,6 +973,28 @@
   "tier": 0,
   "title": "Head of Strategic Accounts, Solutions Architecture",
   "url": "https://stripe.com/jobs/search?gh_jid=8361184"
+ },
+ "greenhouse:talkdesk2:8234123": {
+  "company": "Talkdesk",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Remote - United States",
+  "pay": "$220K\u2013$330K",
+  "tier": 0,
+  "title": "Senior Manager, Solutions Engineer (FSI)",
+  "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8234123"
+ },
+ "greenhouse:talkdesk2:8401303": {
+  "company": "Talkdesk",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-02",
+  "level": "senior_manager",
+  "location": "Bellevue",
+  "pay": "$230K\u2013$275K",
+  "tier": 2,
+  "title": "Senior Manager Forward Deployed AI Engineer",
+  "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8401303"
  },
  "greenhouse:vercel:5979111004": {
   "closed": "2026-11-19",
