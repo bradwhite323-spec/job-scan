@@ -31,6 +31,17 @@
   "title": "Director of Solutions Engineering - EMEA",
   "url": "https://jobs.ashbyhq.com/airwallex/8f5b5c0d-28c9-4181-82e0-92d06597072b"
  },
+ "ashby:apollo:2b269875-47ec-4b7a-ad00-10a4ba07eb1a": {
+  "company": "Apollo.io",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-04",
+  "level": "senior_manager",
+  "location": "San Francisco",
+  "pay": "$230K\u2013$280K",
+  "tier": 1,
+  "title": "Senior Manager, Solutions Consulting",
+  "url": "https://jobs.ashbyhq.com/apollo/2b269875-47ec-4b7a-ad00-10a4ba07eb1a"
+ },
  "ashby:clickhouse:26b657ca-20f4-474a-b832-c567de9fef5a": {
   "company": "ClickHouse",
   "family": "Solution Consulting",
@@ -305,6 +316,17 @@
   "title": "Senior Manager, Solution Engineering,  Korea",
   "url": "https://jobs.ashbyhq.com/snowflake/351a3f36-1d15-415d-8ccf-b006ed99f223"
  },
+ "ashby:snowflake:410d8092-640b-47f5-aa0c-e8cebdd093ad": {
+  "company": "Snowflake",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-04",
+  "level": "director",
+  "location": "DE-Berlin-Trion Building",
+  "pay": "",
+  "tier": 3,
+  "title": "Director, Solution Engineering (Majors)",
+  "url": "https://jobs.ashbyhq.com/snowflake/410d8092-640b-47f5-aa0c-e8cebdd093ad"
+ },
  "ashby:snowflake:5008c8de-ee9b-48d0-bede-b0ed77c67af3": {
   "company": "Snowflake",
   "family": "Solution Consulting",
@@ -372,6 +394,7 @@
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158713007?gh_jid=5158713007"
  },
  "greenhouse:apolloio:6194197004": {
+  "closed": "2026-12-04",
   "company": "Apollo.io",
   "family": "Solution Consulting",
   "first_seen": "2026-12-02",
@@ -498,6 +521,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8397554002"
  },
  "greenhouse:databricks:8397558002": {
+  "closed": "2026-12-04",
   "company": "Databricks",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
@@ -745,6 +769,7 @@
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8629019002"
  },
  "greenhouse:gitlab:8862046002": {
+  "closed": "2026-12-04",
   "company": "GitLab",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
