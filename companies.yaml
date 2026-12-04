@@ -248,6 +248,17 @@ Sales, go-to-market and market intelligence:
   - {name: Seismic, no_guess: true, careers: 'https://seismic.com/careers/'}
   - {name: Common Room, slugs: [commonroom], careers: 'https://www.commonroom.io/careers/'}
 
+AI search visibility (GEO / AEO):
+  - {name: Profound, slugs: [tryprofound, profound], careers: 'https://www.tryprofound.com/careers'}
+  - {name: Bluefish, slugs: [bluefish, bluefishai], careers: 'https://www.bluefishai.com/careers'}
+  - {name: Peec AI, slugs: [peec, peecai], careers: 'https://peec.ai/careers'}
+  - {name: Evertune, slugs: [evertune, evertuneai], careers: 'https://www.evertune.ai/careers'}
+  - {name: Promptwatch, slugs: [promptwatch], careers: 'https://www.promptwatch.com/careers'}
+  - {name: Sitecore, slugs: [sitecore], careers: 'https://www.sitecore.com/company/careers'}  # acquired Scrunch, Jun 2026
+  - {name: Semrush, slugs: [semrush], careers: 'https://www.semrush.com/careers/'}  # now part of Adobe
+  - {name: Similarweb, slugs: [similarweb], careers: 'https://www.similarweb.com/corp/careers/'}
+  - {name: Ahrefs, slugs: [ahrefs], careers: 'https://ahrefs.com/jobs'}
+
 Quantum:
   - {name: IonQ, slugs: [ionq]}
   - {name: Quantinuum, slugs: [quantinuum], careers: 'https://www.quantinuum.com/careers'}
