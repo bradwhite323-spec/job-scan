@@ -28,5 +28,6 @@ tiers:
   - name: Relocation (outside US)
     outside_us: true
 
-# Set to false to drop roles outside the US from the digest entirely.
-show_outside_us: true
+# Set to false to drop roles outside the US from the digest entirely
+# (they're left out of the counts and sections, daily and weekly sweep).
+show_outside_us: false

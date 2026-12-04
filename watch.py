@@ -825,6 +825,10 @@ def focus_sections(roles, header, tier_names, show_outside_us, contacts=None) ->
 def build_digest(new, closed, uncovered, failed, checked, baseline, date_label, show_coverage,
                  tier_names=("Matches",), show_outside_us=True, sweep=(), suggestions=(),
                  contacts=None):
+    if not show_outside_us:   # drop roles outside the US entirely, counts included
+        last = len(tier_names) - 1
+        new = [m for m in new if m.get("tier", last) != last or last == 0]
+        sweep = [m for m in sweep if m.get("tier", last) != last or last == 0]
     lines = []
     n = len(new)
     if baseline:
