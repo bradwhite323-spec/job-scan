@@ -19,7 +19,6 @@ areas in their own section.
    1. Remote (US) or Colorado
    2. San Francisco or New York
    3. Relocation (other US)
-   4. Relocation (outside US)
 
    Remote roles get a warning when the posting limits hours to Pacific,
    Central or Eastern time, excludes Colorado, or lists allowed states
@@ -67,8 +66,9 @@ companies it couldn't find a board for. After that you only get new postings.
   companies it finds off the list.
 - **Titles:** edit the patterns in `titles.yaml`. Set `include_vp: true` to
   also catch VP roles. Set `senior_manager: ''` to stop listing Senior Manager roles.
-- **Locations:** edit `locations.yaml` to add places or reorder tiers. Set
-  `show_outside_us: false` to drop roles outside the US.
+- **Locations:** edit `locations.yaml` to add places or reorder tiers. Roles
+  outside the US are left out (`show_outside_us: false`); set it to `true`
+  to list them again in a "Relocation (outside US)" section.
 - **Quiet days:** by default you get a short "no new matches" message each day,
   which confirms the job ran. To skip those, add a repository variable
   `POST_WHEN_EMPTY` set to `false`.

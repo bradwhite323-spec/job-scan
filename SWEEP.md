@@ -16,7 +16,8 @@ them to Slack. You never post, message, or apply to anything yourself.
 - `companies.yaml`: the companies to **exclude**.
 - `locations.yaml`: location tiers. Preferred: remote US, or remote/hybrid in
   Colorado, San Francisco, or New York. Other US locations are relocation
-  options and are still worth reporting.
+  options and are still worth reporting. Skip roles based outside the US
+  (unless they are also open to remote work from the US).
 - `state/seen.json`: entries with `"source": "sweep"` were already reported.
   Skip their URLs.
 - `state/boards.json`: companies whose entry has `"ats": null` are on the list

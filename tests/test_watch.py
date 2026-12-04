@@ -391,3 +391,18 @@ def test_sweep_marks_focus(tmp_path, monkeypatch):
     ]})
     roles, _ = watch.take_sweep({}, [], S, "2026-12-04")
     assert {r["company"]: r["focus"] for r in roles} == {"Newco Listening": True, "Acme": False}
+
+
+def test_outside_us_dropped():
+    names = [t["name"] for t in watch.load_locations()["tiers"]]
+    last = len(names) - 1
+    roles = [
+        {"company": "A", "title": "Director of Support", "url": "u1", "family": "Product Support",
+         "location": "Remote - US", "tier": 0, "level": "director"},
+        {"company": "B", "title": "Head of Support", "url": "u2", "family": "Product Support",
+         "location": "London, UK", "tier": last, "level": "director"},
+    ]
+    text = watch.build_digest(roles, [], [], [], 5, False, "Fri", False, names, show_outside_us=False,
+                              sweep=[dict(roles[1], url="u3")])
+    assert "1 new match*" in text and "u2" not in text and "u3" not in text and "Weekly sweep" not in text
+    assert watch.load_locations()["show_outside_us"] is False
