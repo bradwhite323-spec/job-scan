@@ -537,13 +537,14 @@ def enrich(job: dict, sorter: LocationSorter) -> dict:
 
 def load_companies(path=ROOT / "companies.yaml"):
     raw = yaml.safe_load(Path(path).read_text())
+    focus = set(raw.pop("focus_sections", None) or [])
     out, seen = [], set()
     for industry, items in raw.items():
         for c in items or []:
             if c["name"] in seen:
                 continue
             seen.add(c["name"])
-            out.append({**c, "industry": industry})
+            out.append({**c, "industry": industry, "focus": industry in focus})
     return out
 
 
@@ -804,6 +805,23 @@ def leveled_sections(roles, tier_names, show_outside_us, contacts=None) -> list[
     return lines
 
 
+FOCUS_TITLE = "Media intelligence and GEO"
+
+
+def focus_sections(roles, header, tier_names, show_outside_us, contacts=None) -> list[str]:
+    """Focus-company roles first under their own header, then the rest."""
+    focus = [m for m in roles if m.get("focus")]
+    rest = [m for m in roles if not m.get("focus")]
+    lines = []
+    if focus:
+        lines.append(f"\n:star: *{header}* ({len(focus)})")
+        lines += leveled_sections(focus, tier_names, show_outside_us, contacts)
+        if rest:
+            lines.append(f"\n:small_blue_diamond: *Everything else* ({len(rest)})")
+    lines += leveled_sections(rest, tier_names, show_outside_us, contacts)
+    return lines
+
+
 def build_digest(new, closed, uncovered, failed, checked, baseline, date_label, show_coverage,
                  tier_names=("Matches",), show_outside_us=True, sweep=(), suggestions=(),
                  contacts=None):
@@ -818,12 +836,13 @@ def build_digest(new, closed, uncovered, failed, checked, baseline, date_label, 
     else:
         lines.append(f"Job watch, {date_label}: no new matches on your list ({checked} boards checked)")
 
-    lines += leveled_sections(new, list(tier_names), show_outside_us, contacts)
+    lines += focus_sections(new, FOCUS_TITLE, list(tier_names), show_outside_us, contacts)
 
     if sweep:
         lines.append(f"\n*Weekly sweep: {len(sweep)} {'role' if len(sweep) == 1 else 'roles'} "
                      f"at companies not on your list*")
-        lines += leveled_sections(sweep, list(tier_names), show_outside_us, contacts)
+        lines += focus_sections(sweep, f"Sweep: {FOCUS_TITLE}", list(tier_names), show_outside_us,
+                                contacts)
     if suggestions:
         lines.append("\n_Worth adding to your list (2+ open roles):_ " + ", ".join(
             _esc(s) for s in suggestions))
@@ -904,7 +923,8 @@ def run(args):
             for j in jobs:
                 hit = matcher.match(j["title"])
                 if hit:
-                    matches.append({**j, "company": c["name"], "family": hit[0], "level": hit[1]})
+                    matches.append({**j, "company": c["name"], "family": hit[0], "level": hit[1],
+                                    "focus": bool(c.get("focus"))})
 
     # 3. Diff, then add location, pay and flags to the new roles.
     new, closed = diff_matches(matches, seen, today.isoformat(), ok)
@@ -967,6 +987,7 @@ def take_sweep(seen: dict, companies: list[dict], sorter: LocationSorter, today:
     Roles at list companies are kept only when the daily check can't read that company's board."""
     inbox = load_json(SWEEP_FILE, {})
     on_list = {_squash(c["name"]) for c in companies if c["name"] not in uncovered}
+    focus_cos = {_squash(c["name"]) for c in companies if c.get("focus")}
     roles = []
     for item in inbox.get("items", []):
         if not item.get("url") or not item.get("title") or not item.get("company"):
@@ -979,6 +1000,7 @@ def take_sweep(seen: dict, companies: list[dict], sorter: LocationSorter, today:
             "location": item.get("location", ""), "family": item.get("family", ""),
             "pay": item.get("pay", ""), "flags": item.get("flags") or [],
             "level": "senior_manager" if _is_sm(item) else "director",
+            "focus": bool(item.get("focus")) or _squash(item["company"]) in focus_cos,
             "workplace": workplace_label(item.get("workplace"), item.get("location", "")),
         }
         role["tier"] = sorter.tier(role["location"], item.get("workplace"))

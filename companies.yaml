@@ -10,6 +10,16 @@
 #
 # Supported platforms: greenhouse, lever, ashby, smartrecruiters, workable, recruitee, workday.
 
+
+# Focus sections: roles at these companies get their own section at the top of
+# the daily digest and the weekly sweep, ahead of everything else.
+focus_sections:
+  - AI search visibility (GEO / AEO)
+  - Media and PR intelligence
+  - Social listening and consumer intelligence
+  - Narrative intelligence and risk
+  - Media data, licensing, brand safety and reputation
+
 AI labs, infrastructure and apps:
   - {name: Anthropic, slugs: [anthropic]}
   - {name: OpenAI, slugs: [openai]}
@@ -32,7 +42,6 @@ AI labs, infrastructure and apps:
   - {name: Modal, slugs: [modal]}
   - {name: CoreWeave, slugs: [coreweave]}
   - {name: Lambda, slugs: [lambda, lambdalabs]}
-  - {name: Anysphere (Cursor), slugs: [cursor, anysphere]}
   - {name: Cognition, slugs: [cognition]}
 
 Conversational AI and CX:
@@ -45,7 +54,6 @@ Conversational AI and CX:
   - {name: Intercom, board: {ats: greenhouse, slug: intercom}}  # board is titled "Fin"
   - {name: Gong, slugs: [gongio, gong], linkedin_id: 10454372}
   - {name: Talkdesk, slugs: [talkdesk2, talkdesk]}
-  - {name: ASAPP, slugs: [asapp], careers: 'https://www.asapp.com/careers'}
   - {name: Observe.AI, slugs: [observeai]}
   - {name: Ada, slugs: [ada18, ada]}
   - {name: Zendesk, slugs: [zendesk], careers: 'https://jobs.zendesk.com'}
@@ -66,25 +74,21 @@ Fintech and spend management:
   - {name: Navan, slugs: [navan, tripactions]}
   - {name: Bill.com, slugs: [billcom, bill]}
   - {name: Modern Treasury, slugs: [moderntreasury]}
-  - {name: Marqeta, slugs: [marqeta], careers: 'https://www.marqeta.com/company/careers'}
   - {name: Affirm, slugs: [affirm]}
   - {name: Tipalti, slugs: [tipalti], careers: 'https://tipalti.com/careers/'}
   - {name: Wealthfront, slugs: [wealthfront]}
   - {name: Robinhood, slugs: [robinhood]}
 
 HR, payroll and global employment:
-  - {name: Deel, slugs: [deel], careers: 'https://www.deel.com/careers'}
   - {name: Rippling, board: {ats: rippling, slug: rippling}}
   - {name: Gusto, slugs: [gusto]}
   - {name: Justworks, slugs: [justworks]}
   - {name: Checkr, slugs: [checkr]}
   - {name: Remote, slugs: [remote, remotecom]}
   - {name: Oyster, slugs: [oysterhr, oyster]}
-  - {name: Papaya Global, slugs: [papayaglobal], careers: 'https://www.papayaglobal.com/careers/'}
   - {name: Lattice, slugs: [lattice]}
   - {name: HiBob, slugs: [hibob]}
   - {name: BambooHR, slugs: [bamboohr]}
-  - {name: Paylocity, slugs: [paylocity], careers: 'https://www.paylocity.com/careers/'}
 
 Productivity and collaboration:
   - {name: Notion, slugs: [notion]}
@@ -100,10 +104,7 @@ Productivity and collaboration:
   - {name: Miro, slugs: [miro, realtimeboardglobal]}
   - {name: Airtable, slugs: [airtable]}
   - {name: ClickUp, slugs: [clickup]}
-  - {name: Monday.com, slugs: [mondaycom, monday], careers: 'https://monday.com/careers'}
   - {name: Atlassian, slugs: [atlassian], careers: 'https://www.atlassian.com/company/careers/all-jobs'}
-  - {name: Superhuman (Grammarly), slugs: [grammarly, superhuman], careers: 'https://www.grammarly.com/jobs'}
-  - {name: Framer, slugs: [framer], careers: 'https://www.framer.com/careers/'}
   - {name: Retool, slugs: [retool], careers: 'https://retool.com/careers'}
   - {name: Zapier, slugs: [zapier]}
   - {name: Vercel, slugs: [vercel]}
@@ -120,7 +121,6 @@ Data, observability and developer infrastructure:
   - {name: Dataiku, slugs: [dataiku]}
   - {name: Fivetran, slugs: [fivetran]}
   - {name: dbt Labs, skip: true}  # merged with Fivetran; covered by Fivetran's board
-  - {name: Confluent, slugs: [confluent], careers: 'https://careers.confluent.io'}
   - {name: MongoDB, slugs: [mongodb]}
   - {name: Grafana Labs, slugs: [grafanalabs]}
   - {name: Chronosphere, slugs: [chronosphere], careers: 'https://chronosphere.io/careers/'}
@@ -138,7 +138,6 @@ Security:
   - {name: Dragos, slugs: [dragos]}
   - {name: Okta, slugs: [okta]}
   - {name: Recorded Future, slugs: [recordedfuture]}
-  - {name: Pindrop, slugs: [pindrop], careers: 'https://www.pindrop.com/careers'}
   - {name: Patch My PC, slugs: [patchmypc]}
   - {name: Wiz, slugs: [wizinc, wiz]}
   - {name: Snyk, slugs: [snyk]}
@@ -148,18 +147,15 @@ Security:
   - {name: 1Password, slugs: [1password, onepassword]}
   - {name: Tanium, slugs: [tanium]}
   - {name: Chainguard, slugs: [chainguard]}
-  - {name: Cyera, slugs: [cyera], careers: 'https://www.cyera.com/careers'}
   - {name: Island, slugs: [island]}
   - {name: Semgrep, slugs: [semgrep]}
   - {name: Axonius, slugs: [axonius]}
   - {name: Expel, slugs: [expel]}
   - {name: Socure, slugs: [socure]}
   - {name: Persona, slugs: [withpersona, persona]}
-  - {name: Blackbird.AI, board: {ats: workable, slug: blackbirdai}}
 
 Digital and mental health:
   - {name: Ro, slugs: [ro, roman]}
-  - {name: Hims & Hers, slugs: [hims, himsandhers], careers: 'https://www.hims.com/careers-professional'}
   - {name: GoodRx, slugs: [goodrx]}
   - {name: Headway, slugs: [headway]}
   - {name: Grow Therapy, slugs: [growtherapy]}
@@ -167,7 +163,6 @@ Digital and mental health:
   - {name: Cityblock Health, slugs: [cityblock, cityblockhealth], careers: 'https://www.cityblock.com/careers'}
   - {name: Komodo Health, slugs: [komodohealth]}
   - {name: Oura, slugs: [oura, ouraring]}
-  - {name: Spring Health, slugs: [springhealth], careers: 'https://www.springhealth.com/careers'}
   - {name: Lyra Health, slugs: [lyrahealth]}
   - {name: Hinge Health, slugs: [hingehealth]}
   - {name: Omada Health, slugs: [omadahealth, omada]}
@@ -185,7 +180,6 @@ Healthcare AI:
   - {name: Ambience Healthcare, slugs: [ambiencehealthcare, ambience]}
   - {name: Suki, slugs: [sukiai, suki]}
   - {name: Commure, slugs: [commure]}
-  - {name: Tempus AI, slugs: [tempus], careers: 'https://www.tempus.com/careers/'}
 
 Biotech and AI drug discovery:
   - {name: Recursion, slugs: [recursionpharmaceuticals, recursion]}
@@ -194,9 +188,7 @@ Biotech and AI drug discovery:
   - {name: Isomorphic Labs, slugs: [isomorphiclabs]}
   - {name: Xaira Therapeutics, slugs: [xairatherapeutics, xaira]}
   - {name: Generate Biomedicines, slugs: [generatebiomedicines]}
-  - {name: Insilico Medicine, slugs: [insilicomedicine], careers: 'https://insilico.com/careers'}
   - {name: Absci, slugs: [absci]}
-  - {name: Schrodinger, slugs: [schrodinger], careers: 'https://www.schrodinger.com/careers/'}
 
 Defense and government tech:
   - {name: Palantir, slugs: [palantir]}
@@ -210,27 +202,21 @@ Defense and government tech:
   - {name: Vannevar Labs, slugs: [vannevarlabs]}
   - {name: Second Front Systems, slugs: [secondfront, secondfrontsystems]}
   - {name: Booz Allen Hamilton, slugs: [boozallen], careers: 'https://careers.boozallen.com'}
-  - {name: Leidos, slugs: [leidos], careers: 'https://careers.leidos.com'}
 
 Insurance and insurtech:
   - {name: Pie Insurance, slugs: [pieinsurance]}
-  - {name: CSAA Insurance Group, slugs: [csaa], careers: 'https://careers.csaa.com'}
   - {name: Coalition, slugs: [coalition]}
   - {name: Openly, slugs: [openly]}
   - {name: Kin Insurance, slugs: [kininsurance, kin]}
   - {name: Lemonade, slugs: [lemonade]}
   - {name: Next Insurance, aliases: [ERGO NEXT Insurance, ERGO NEXT], slugs: [nextinsurance], careers: 'https://www.nextinsurance.com/careers/'}
-  - {name: Clearcover, slugs: [clearcover], careers: 'https://clearcover.com/careers/'}
   - {name: Root Insurance, slugs: [rootinsurance, root], careers: 'https://www.joinroot.com/careers/'}
   - {name: Hippo, slugs: [hippo], careers: 'https://www.hippo.com/careers'}
 
 SMB and vertical SaaS:
   - {name: Toast, slugs: [toast]}
   - {name: Klaviyo, slugs: [klaviyo]}
-  - {name: EverCommerce, slugs: [evercommerce], careers: 'https://www.evercommerce.com/careers/'}
   - {name: ServiceTitan, slugs: [servicetitan]}
-  - {name: Procore, slugs: [ProcoreTechnologies, procore], careers: 'https://careers.procore.com'}
-  - {name: Shopify, slugs: [shopify], careers: 'https://www.shopify.com/careers'}
   - {name: Jobber, slugs: [jobber, getjobber]}
   - {name: Housecall Pro, slugs: [housecallpro], careers: 'https://www.housecallpro.com/careers/'}
   - {name: Owner.com, slugs: [owner, ownercom]}
@@ -245,8 +231,6 @@ Sales, go-to-market and market intelligence:
   - {name: Outreach, slugs: [outreach]}
   - {name: ZoomInfo, slugs: [zoominfo]}
   - {name: HubSpot, slugs: [hubspotjobs, hubspot]}
-  - {name: Seismic, no_guess: true, careers: 'https://seismic.com/careers/'}
-  - {name: Common Room, slugs: [commonroom], careers: 'https://www.commonroom.io/careers/'}
 
 AI search visibility (GEO / AEO):
   - {name: Profound, slugs: [tryprofound, profound], careers: 'https://www.tryprofound.com/careers'}
@@ -258,6 +242,51 @@ AI search visibility (GEO / AEO):
   - {name: Semrush, slugs: [semrush], careers: 'https://www.semrush.com/careers/'}  # now part of Adobe
   - {name: Similarweb, slugs: [similarweb], careers: 'https://www.similarweb.com/corp/careers/'}
   - {name: Ahrefs, slugs: [ahrefs], careers: 'https://ahrefs.com/jobs'}
+  - {name: Siteimprove, slugs: [siteimprove], careers: 'https://www.siteimprove.com/careers/'}
+  - {name: IQRush, slugs: [iqrush]}
+  - {name: Conductor, no_guess: true, slugs: [conductor], careers: 'https://www.conductor.com/careers/'}
+  - {name: BrightEdge, slugs: [brightedge], careers: 'https://www.brightedge.com/careers'}
+  - {name: Botify, slugs: [botify], careers: 'https://www.botify.com/careers'}
+
+Media and PR intelligence:
+  - {name: Meltwater, slugs: [meltwater], careers: 'https://www.meltwater.com/en/careers'}
+  - {name: Muck Rack, slugs: [muckrack], careers: 'https://muckrack.com/careers'}
+  - {name: Onclusive, slugs: [onclusive], careers: 'https://onclusive.com/careers/'}
+  - {name: Signal AI, slugs: [signalai, signal-ai], careers: 'https://www.signal-ai.com/careers'}
+  - {name: Agility PR Solutions, slugs: [agilitypr, agilityprsolutions]}
+  - {name: Critical Mention, slugs: [criticalmention]}
+  - {name: TVEyes, slugs: [tveyes]}
+
+Social listening and consumer intelligence:
+  - {name: Sprinklr, slugs: [sprinklr], careers: 'https://www.sprinklr.com/careers/'}
+  - {name: Hootsuite (Talkwalker), slugs: [hootsuite, talkwalker], careers: 'https://www.hootsuite.com/about/careers'}
+  - {name: Sprout Social, slugs: [sproutsocial], careers: 'https://sproutsocial.com/careers/'}
+  - {name: Pulsar, no_guess: true, slugs: [pulsarplatform], careers: 'https://www.pulsarplatform.com/careers'}
+  - {name: Brand24, slugs: [brand24]}
+  - {name: YouScan, slugs: [youscan]}
+  - {name: NetBase Quid, slugs: [netbasequid, quid, netbase]}
+  - {name: Audiense, slugs: [audiense]}
+
+Narrative intelligence and risk:
+  - {name: PeakMetrics, slugs: [peakmetrics]}
+  - {name: Cyabra, slugs: [cyabra]}
+  - {name: Alethea, slugs: [alethea, aletheagroup]}
+  - {name: Graphika, slugs: [graphika]}
+  - {name: Logically, no_guess: true, slugs: [logically, logicallyai]}
+  - {name: Dataminr, slugs: [dataminr], careers: 'https://www.dataminr.com/careers'}
+
+Media data, licensing, brand safety and reputation:
+  - {name: TollBit, slugs: [tollbit]}
+  - {name: ProRata, slugs: [prorata, prorataai]}
+  - {name: DoubleVerify, slugs: [doubleverify], careers: 'https://doubleverify.com/careers/'}
+  - {name: Integral Ad Science, slugs: [integralads, integraladscience], careers: 'https://integralads.com/careers/'}
+  - {name: Yext, slugs: [yext], careers: 'https://www.yext.com/careers'}
+  - {name: Birdeye, slugs: [birdeye], careers: 'https://birdeye.com/careers/'}
+  - {name: Reputation, no_guess: true, slugs: [reputation, reputationcom], careers: 'https://reputation.com/careers/'}
+  - {name: CreatorIQ, slugs: [creatoriq]}
+  - {name: Q4 Inc, no_guess: true, slugs: [q4inc, q4], careers: 'https://www.q4inc.com/careers/'}
+  - {name: Dow Jones, slugs: [dowjones], careers: 'https://dowjones.jobs'}
+  - {name: LexisNexis, slugs: [lexisnexis], careers: 'https://www.relx.com/careers'}
 
 Quantum:
   - {name: IonQ, slugs: [ionq]}
@@ -269,16 +298,12 @@ Quantum:
 
 Data centers, compute and telecom:
   - {name: Vantage Data Centers, slugs: [vantagedatacenters], careers: 'https://vantage-dc.com/careers/'}
-  - {name: Calix, slugs: [calix], careers: 'https://www.calix.com/company/careers.html'}
   - {name: Aligned Data Centers, slugs: [aligneddatacenters, aligned]}
   - {name: QTS Data Centers, slugs: [qtsdatacenters, qts]}
   - {name: Crusoe, slugs: [crusoe, crusoeenergysystems]}
-  - {name: Switch, slugs: [switch], careers: 'https://www.switch.com/careers/'}
-  - {name: Ciena, slugs: [ciena], careers: 'https://careers.ciena.com'}
 
 Education and learning:
   - {name: 2U, slugs: [2u]}
-  - {name: Wiley, slugs: [wiley], careers: 'https://careers.wiley.com'}
   - {name: Coursera, slugs: [coursera]}
   - {name: Guild, slugs: [guild, guildeducation]}
   - {name: Handshake, slugs: [handshake]}
