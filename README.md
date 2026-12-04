@@ -1,6 +1,6 @@
 # Job watch
 
-Checks about 200 target companies' job boards every morning and posts new
+Checks about 250 target companies' job boards every morning and posts new
 Director and Head-level Solution Consulting, Product Support and Forward
 Deployed Engineering roles to Slack, plus Senior Manager roles in the same
 areas in their own section.
@@ -60,6 +60,11 @@ companies it couldn't find a board for. After that you only get new postings.
   careers URL, for example
   `workday: https://acme.wd5.myworkdayjobs.com/External`. To pin a board that
   was found under the wrong name, add `board: {ats: greenhouse, slug: acme}`.
+- **Focus companies:** sections named under `focus_sections` at the top of
+  `companies.yaml` (media intelligence, social listening, narrative
+  intelligence, GEO and adjacent) post in their own section at the top of the
+  digest, ahead of everything else. The weekly sweep does the same for focus
+  companies it finds off the list.
 - **Titles:** edit the patterns in `titles.yaml`. Set `include_vp: true` to
   also catch VP roles. Set `senior_manager: ''` to stop listing Senior Manager roles.
 - **Locations:** edit `locations.yaml` to add places or reorder tiers. Set

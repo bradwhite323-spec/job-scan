@@ -46,6 +46,17 @@ Run 25 to 40 searches that pair the titles with the job platforms, for example:
   `"Senior Manager, Presales"`, `"Senior Manager, Solutions Consulting"`,
   `"Senior Manager, Customer Support"`, `"Senior Manager, Forward Deployed"`.
 
+- Focus industries, about a quarter of the searches: media monitoring and
+  PR intelligence, social listening and consumer intelligence, narrative
+  intelligence and disinformation, and AI search visibility (GEO / AEO). Pair
+  the titles with those terms, for example
+  `"Director of Solutions Engineering" "media intelligence"`,
+  `"Head of Support" "social listening"`,
+  `"Senior Manager, Solutions Consulting" "narrative intelligence"`,
+  `"Director" "Solutions" "AI visibility" OR "answer engine optimization"`.
+  Never include Cision or Zignal Labs, or companies Cision owns
+  (Brandwatch, PR Newswire, Trajaan).
+
 Favor results from the past two weeks. Stop when searches stop turning up
 companies you haven't seen.
 
@@ -84,7 +95,8 @@ add your verified roles. Format:
       "level": "Director",
       "pay": "$190K–$240K",
       "flags": [],
-      "found": "YYYY-MM-DD"
+      "found": "YYYY-MM-DD",
+      "focus": false
     }
   ],
   "suggest_add": ["Acme Robotics (2 roles)"]
@@ -94,6 +106,8 @@ add your verified roles. Format:
 `family` is one of `Solution Consulting`, `Product Support`, `Forward Deployed`.
 `level` is `Director` (Director or Head titles) or `Senior Manager`; the digest
 lists Senior Manager roles in their own section.
+Set `focus` to `true` when the company's main business is in one of the focus
+industries above; the digest lists those roles in their own section at the top.
 Put a company in `suggest_add` when you verified 2 or more matching roles there.
 
 Also append a short entry to `state/sweep_log.md`: the date, searches run,

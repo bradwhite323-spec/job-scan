@@ -361,3 +361,33 @@ def test_connections_pack_roundtrip(tmp_path, monkeypatch):
     monkeypatch.setenv("CONNECTIONS_B64", blob)
     people = connections.load()
     assert people[0]["company"] == "Gong" and "a@b.c" not in str(people)   # email dropped
+
+
+def test_focus_companies_and_section():
+    cos = {c["name"]: c for c in watch.load_companies()}
+    assert cos["Meltwater"]["focus"] and cos["Profound"]["focus"] and not cos["Stripe"]["focus"]
+    assert "Seismic" not in cos and "focus_sections" not in cos
+    roles = [
+        {"company": "Stripe", "title": "Director of Support", "url": "u1", "family": "Product Support",
+         "location": "Remote - US", "tier": 0, "level": "director"},
+        {"company": "Meltwater", "title": "Head of Solutions Engineering", "url": "u2",
+         "family": "Solution Consulting", "location": "Remote - US", "tier": 0, "level": "director",
+         "focus": True},
+        {"company": "Muck Rack", "title": "Senior Manager, Customer Support", "url": "u3",
+         "family": "Product Support", "location": "Remote - US", "tier": 0, "level": "senior_manager",
+         "focus": True},
+    ]
+    text = watch.build_digest(roles, [], [], [], 5, False, "Fri Dec 4", False, ["Remote (US) or Colorado"])
+    assert text.index("*Media intelligence and GEO* (2)") < text.index("u2") < text.index("u3") \
+        < text.index("*Everything else* (1)") < text.index("u1")
+
+
+def test_sweep_marks_focus(tmp_path, monkeypatch):
+    monkeypatch.setattr(watch, "SWEEP_FILE", tmp_path / "sweep.json")
+    watch.save_json(watch.SWEEP_FILE, {"items": [
+        {"company": "Newco Listening", "title": "Director of Support", "url": "https://n/1",
+         "location": "Remote - US", "focus": True},
+        {"company": "Acme", "title": "Director of Support", "url": "https://a/1", "location": "Remote - US"},
+    ]})
+    roles, _ = watch.take_sweep({}, [], S, "2026-12-04")
+    assert {r["company"]: r["focus"] for r in roles} == {"Newco Listening": True, "Acme": False}
