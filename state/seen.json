@@ -990,6 +990,7 @@
   "url": "https://stripe.com/jobs/search?gh_jid=8358044"
  },
  "greenhouse:stripe:8361184": {
+  "closed": "2026-12-05",
   "company": "Stripe",
   "family": "Solution Consulting",
   "first_seen": "2026-11-10",
@@ -1052,6 +1053,17 @@
   "title": "Head of Solutions Architecture, Startups",
   "url": "https://job-boards.greenhouse.io/vercel/jobs/6119846004"
  },
+ "rippling:birdeye-inc:ac18ea3e-761b-4c81-b813-cfca3bbc0cc4": {
+  "company": "Birdeye",
+  "family": "Product Support",
+  "first_seen": "2026-12-05",
+  "level": "director",
+  "location": "Gurugram, India",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Director, Engineering (Customer Experience)",
+  "url": "https://ats.rippling.com/birdeye-inc/jobs/ac18ea3e-761b-4c81-b813-cfca3bbc0cc4"
+ },
  "sweep:https://apply.workable.com/gbg/jobs/view/7D18B2258B": {
   "company": "GBG",
   "family": "Solution Consulting",
@@ -1107,6 +1119,7 @@
   "url": "https://job-boards.greenhouse.io/blackthorn/jobs/5696029004"
  },
  "sweep:https://job-boards.greenhouse.io/conductor/jobs/7477047": {
+  "closed": "2026-12-05",
   "company": "Conductor",
   "family": "Solution Consulting",
   "first_seen": "2026-11-09",
