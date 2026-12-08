@@ -31,6 +31,17 @@
   "title": "Director of Solutions Engineering - EMEA",
   "url": "https://jobs.ashbyhq.com/airwallex/8f5b5c0d-28c9-4181-82e0-92d06597072b"
  },
+ "ashby:airwallex:9be80f34-ec89-4e60-934a-ab25fc54952b": {
+  "company": "Airwallex",
+  "family": "Product Support",
+  "first_seen": "2026-12-08",
+  "level": "senior_manager",
+  "location": "SG - Singapore",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Operations Strategy (Customer Experience)",
+  "url": "https://jobs.ashbyhq.com/airwallex/9be80f34-ec89-4e60-934a-ab25fc54952b"
+ },
  "ashby:apollo:2b269875-47ec-4b7a-ad00-10a4ba07eb1a": {
   "company": "Apollo.io",
   "family": "Solution Consulting",
@@ -426,6 +437,7 @@
   "url": "https://c3.ai/job-description/8642819002?gh_jid=8642819002"
  },
  "greenhouse:calendly:8646568002": {
+  "closed": "2026-12-08",
   "company": "Calendly",
   "family": "Product Support",
   "first_seen": "2026-12-02",
@@ -651,6 +663,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002"
  },
  "greenhouse:databricks:8937360002": {
+  "closed": "2026-12-08",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-02",
@@ -662,6 +675,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002"
  },
  "greenhouse:databricks:8948868002": {
+  "closed": "2026-12-08",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-02",
@@ -673,6 +687,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002"
  },
  "greenhouse:databricks:8948870002": {
+  "closed": "2026-12-08",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-02",
@@ -684,6 +699,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002"
  },
  "greenhouse:databricks:8948900002": {
+  "closed": "2026-12-08",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-02",
@@ -896,6 +912,7 @@
   "url": "https://www.okta.com/company/careers/opportunity/8176587?gh_jid=8176587"
  },
  "greenhouse:okta:8260224": {
+  "closed": "2026-12-08",
   "company": "Okta",
   "family": "Solution Consulting",
   "first_seen": "2026-12-02",
@@ -1559,6 +1576,17 @@
   "tier": 2,
   "title": "Director Solutions Consulting",
   "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Seattle-United-States-of-America/Director-Solutions-Consulting_JR-024133"
+ },
+ "workday:sprinklr:/job/Germany---Hamburg/Director--Solutions-Consultants_113397-JOB": {
+  "company": "Sprinklr",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-08",
+  "level": "director",
+  "location": "2 Locations",
+  "pay": "",
+  "tier": 3,
+  "title": "Director, Solutions Consultants",
+  "url": "https://sprinklr.wd1.myworkdayjobs.com/careers/job/Germany---Hamburg/Director--Solutions-Consultants_113397-JOB"
  },
  "workday:vantagedc:/job/Remote---TX/Senior-Director--Solutions-Engineering--NA_R18547": {
   "company": "Vantage Data Centers",
