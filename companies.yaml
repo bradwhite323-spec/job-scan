@@ -233,9 +233,9 @@ Sales, go-to-market and market intelligence:
   - {name: HubSpot, slugs: [hubspotjobs, hubspot]}
 
 AI search visibility (GEO / AEO):
-  - {name: Profound, slugs: [tryprofound, profound], careers: 'https://www.tryprofound.com/careers'}
+  - {name: Profound, board: {ats: ashby, slug: Profound}, careers: 'https://www.tryprofound.com/careers'}  # greenhouse 'profound' is a different company (ProFound)
   - {name: Bluefish, slugs: [bluefish, bluefishai], careers: 'https://www.bluefishai.com/careers'}
-  - {name: Peec AI, slugs: [peec, peecai], careers: 'https://peec.ai/careers'}
+  - {name: Peec AI, board: {ats: ashby, slug: peec}, careers: 'https://peec.ai/careers'}
   - {name: Evertune, slugs: [evertune, evertuneai], careers: 'https://www.evertune.ai/careers'}
   - {name: Promptwatch, slugs: [promptwatch], careers: 'https://www.promptwatch.com/careers'}
   - {name: Sitecore, slugs: [sitecore], careers: 'https://www.sitecore.com/company/careers'}  # acquired Scrunch, Jun 2026
@@ -247,6 +247,7 @@ AI search visibility (GEO / AEO):
   - {name: Conductor, no_guess: true, slugs: [conductor], careers: 'https://www.conductor.com/careers/'}
   - {name: BrightEdge, slugs: [brightedge], careers: 'https://www.brightedge.com/careers'}
   - {name: Botify, slugs: [botify], careers: 'https://www.botify.com/careers'}
+  - {name: Otterly AI, slugs: [otterly, otterlyai], careers: 'https://otterly.ai/careers'}  # no job board yet; careers page lists openings by email only
 
 Media and PR intelligence:
   - {name: Meltwater, slugs: [meltwater], careers: 'https://www.meltwater.com/en/careers'}
@@ -281,7 +282,7 @@ Media data, licensing, brand safety and reputation:
   - {name: DoubleVerify, slugs: [doubleverify], careers: 'https://doubleverify.com/careers/'}
   - {name: Integral Ad Science, slugs: [integralads, integraladscience], careers: 'https://integralads.com/careers/'}
   - {name: Yext, slugs: [yext], careers: 'https://www.yext.com/careers'}
-  - {name: Birdeye, slugs: [birdeye], careers: 'https://birdeye.com/careers/'}
+  - {name: Birdeye, board: {ats: rippling, slug: birdeye-inc}, careers: 'https://birdeye.com/careers/'}
   - {name: Reputation, no_guess: true, slugs: [reputation, reputationcom], careers: 'https://reputation.com/careers/'}
   - {name: CreatorIQ, slugs: [creatoriq]}
   - {name: Q4 Inc, no_guess: true, slugs: [q4inc, q4], careers: 'https://www.q4inc.com/careers/'}
