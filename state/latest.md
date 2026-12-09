@@ -1,7 +1,7 @@
-Job watch, Tue Dec 8: no new matches on your list (216 boards checked)
+Job watch, Wed Dec 9: no new matches on your list (214 boards checked)
 
-_No longer listed (6):_ Director, Customer Support · Calendly; Senior Manager, AI Forward Deployed Engineering · Databricks; Senior Manager, AI Forward Deployed Engineering · Databricks; Senior Manager, AI Forward Deployed Engineering · Databricks; Senior Manager, AI Forward Deployed Engineering · Databricks; Senior Manager, Solutions Engineering, Auth0 · Okta
+_No longer listed (1):_ Director, Delivery Solutions Architects - Public Sector · Databricks
 
-:warning: Couldn't read 2 board(s): Cribl, Vantage Data Centers
+:warning: Couldn't read 3 board(s): Arctic Wolf, DoubleVerify, Sprinklr
 
-_34 companies not covered yet (listed on Mondays)._
+_35 companies not covered yet (listed on Mondays)._
