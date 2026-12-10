@@ -59,6 +59,8 @@ companies it couldn't find a board for. After that you only get new postings.
   careers URL, for example
   `workday: https://acme.wd5.myworkdayjobs.com/External`. To pin a board that
   was found under the wrong name, add `board: {ats: greenhouse, slug: acme}`.
+  For a startup that posts only on its Y Combinator page, use
+  `board: {ats: yc, slug: acme}` (from `ycombinator.com/companies/acme/jobs`).
 - **Focus companies:** sections named under `focus_sections` at the top of
   `companies.yaml` (media intelligence, social listening, narrative
   intelligence, GEO and adjacent) post in their own section at the top of the

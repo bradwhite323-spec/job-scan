@@ -47,6 +47,19 @@ Run 25 to 40 searches that pair the titles with the job platforms, for example:
   `"Senior Manager, Presales"`, `"Senior Manager, Solutions Consulting"`,
   `"Senior Manager, Customer Support"`, `"Senior Manager, Forward Deployed"`.
 
+- Y Combinator startups, 4 to 6 of the searches: YC companies often post only
+  on their YC page (`ycombinator.com/companies/<name>/jobs`) or on Work at a
+  Startup, which the other platform searches miss. For example:
+  `site:ycombinator.com/companies "jobs" "Head of Support"`,
+  `site:ycombinator.com/companies "jobs" "Head of Solutions"`,
+  `site:ycombinator.com/companies "jobs" "Director" "Solutions Engineering"`,
+  `site:ycombinator.com/companies "jobs" "Forward Deployed"`,
+  `site:workatastartup.com "Head of Customer Success" OR "Head of Support"`.
+  Verify a YC role by fetching its `ycombinator.com/companies/<name>/jobs/...`
+  page (it shows the title, location, pay and an Apply button) and use that
+  page as the role's `url`. For a company with 2 or more matching roles, the
+  `suggest_add` entry can note "YC page" so it can be added with
+  `board: {ats: yc, slug: <name>}`.
 - Focus industries, about a quarter of the searches: media monitoring and
   PR intelligence, social listening and consumer intelligence, narrative
   intelligence and disinformation, and AI search visibility (GEO / AEO). Pair
