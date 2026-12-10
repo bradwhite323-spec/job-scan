@@ -296,6 +296,85 @@ def read_eightfold(spec):
     return jobs, None
 
 
+def _yc_postings(node):
+    """Finds the list of job postings anywhere in a YC page's embedded data."""
+    if isinstance(node, dict):
+        for key in ("jobPostings", "job_postings", "jobs"):
+            v = node.get(key)
+            if isinstance(v, list) and v and isinstance(v[0], dict) and "title" in v[0]:
+                return v
+        for v in node.values():
+            found = _yc_postings(v)
+            if found is not None:
+                return found
+    elif isinstance(node, list):
+        for v in node:
+            found = _yc_postings(v)
+            if found is not None:
+                return found
+    return None
+
+
+def _yc_company_name(node):
+    if isinstance(node, dict):
+        comp = node.get("company")
+        if isinstance(comp, dict) and comp.get("name"):
+            return comp["name"]
+        for v in node.values():
+            name = _yc_company_name(v)
+            if name:
+                return name
+    return None
+
+
+def read_yc(slug):
+    """Jobs listed on a Y Combinator company page (ycombinator.com/companies/<slug>/jobs),
+    for startups that post only through YC / Work at a Startup."""
+    page_url = f"https://www.ycombinator.com/companies/{slug}/jobs"
+    r = requests.get(page_url, timeout=TIMEOUT, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; job-watch/1.0; careers page check)",
+        "Accept": "text/html,application/xhtml+xml"})
+    if r.status_code == 404:
+        raise NotFound(slug)
+    r.raise_for_status()
+    text = r.text
+    jobs, board_name = [], None
+    m = re.search(r'data-page="([^"]+)"', text)
+    if m:
+        data = json.loads(html.unescape(m.group(1)))
+        board_name = _yc_company_name(data.get("props") or data)
+        for j in _yc_postings(data.get("props") or data) or []:
+            url = j.get("url") or j.get("show_path") or j.get("path") or ""
+            if url.startswith("/"):
+                url = "https://www.ycombinator.com" + url
+            jid = j.get("id") or url.rstrip("/").rsplit("/", 1)[-1]
+            location = j.get("location") or j.get("locations") or ""
+            if isinstance(location, list):
+                location = "; ".join(map(_loc_name, location))
+            remote = str(j.get("remote") or "").lower()
+            workplace = "Remote" if remote in ("yes", "only", "true") or "remote" in str(location).lower() else None
+            pay = j.get("salaryRange") or j.get("salary_range") or ""
+            jobs.append(_job("yc", slug, jid, j.get("title"), location,
+                             j.get("role") or j.get("roleSpecificType") or j.get("type"),
+                             url or page_url, j.get("createdAt") or j.get("created_at") or "",
+                             workplace=workplace, pay_text=str(pay),
+                             text=html_to_text(j.get("description") or ""), has_detail=True))
+    if not m or not jobs:
+        # Fallback: job links in the page itself.
+        seen_ids = set()
+        pat = rf'href="((?:https://www\.ycombinator\.com)?/companies/{re.escape(slug)}/jobs/([A-Za-z0-9]+)-[^"]*)"[^>]*>(.*?)</a>'
+        for href, jid, label in re.findall(pat, text, re.S):
+            title = html_to_text(label).strip()
+            if not title or jid in seen_ids:
+                continue
+            seen_ids.add(jid)
+            url = href if href.startswith("http") else "https://www.ycombinator.com" + href
+            jobs.append(_job("yc", slug, jid, title, "", "", url, ""))
+    if not m and not jobs and f"/companies/{slug}" not in text:
+        raise NotFound(slug)
+    return jobs, board_name
+
+
 READERS = {
     "greenhouse": read_greenhouse,
     "ashby": read_ashby,
@@ -307,7 +386,7 @@ READERS = {
 
 # Platforms found by reading a careers page (not guessed from the company name).
 EXTRA_READERS = {"levereu": read_lever_eu, "eightfold": read_eightfold,
-                 "gem": read_gem, "rippling": read_rippling,
+                 "gem": read_gem, "rippling": read_rippling, "yc": read_yc,
                  "workday": lambda url: read_workday(url)}
 
 # Careers-page patterns: (platform, regex capturing the board name or URL)
@@ -323,6 +402,7 @@ SNIFF_PATTERNS = [
     ("workday", r"(https?://[a-z0-9-]+\.wd\d+\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?[A-Za-z0-9_-]+)"),
     ("gem", r"jobs\.gem\.com/([a-z0-9_-]+)"),
     ("rippling", r"ats\.rippling\.com/([a-z0-9_-]+)"),
+    ("yc", r"ycombinator\.com/companies/([a-z0-9_-]+)/jobs"),
 ]
 # Recognized but not readable yet; reported so we know what each company uses.
 UNSUPPORTED = {"icims": r"icims\.com", "eightfold": r"eightfold\.ai", "jobvite": r"jobvite\.com",
@@ -1036,6 +1116,16 @@ def probe(args):
         "workable": "https://apply.workable.com/api/v1/widget/accounts/{s}",
     }
     for slug in args.slugs:
+        if slug.startswith("board:"):
+            ats, board = slug[6:].split(":", 1)
+            try:
+                jobs, name = (READERS.get(ats) or EXTRA_READERS[ats])(board)
+                print(f"BOARD {ats}:{board} name={name!r} jobs={len(jobs)}")
+                for j in jobs[:15]:
+                    print(f"  {j['title']} | {j['location']} | {j['url']} | {j['_src'].get('pay_text', '')}")
+            except Exception as e:  # noqa: BLE001
+                print(f"BOARD {ats}:{board} -> ERR {type(e).__name__}: {e}")
+            continue
         if slug.startswith("sniff:"):
             found, unsupported = sniff_careers(slug[6:])
             print(f"SNIFF {slug[6:]} -> {found} unsupported={unsupported}")

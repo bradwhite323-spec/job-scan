@@ -8,7 +8,9 @@
 #   aliases: other spellings people use on LinkedIn, e.g. [Gong.io]
 #   linkedin_id: the company's numeric LinkedIn ID, filled in by the warm-intros skill
 #
-# Supported platforms: greenhouse, lever, ashby, smartrecruiters, workable, recruitee, workday.
+# Supported platforms: greenhouse, lever, ashby, smartrecruiters, workable, recruitee, workday,
+# and yc (a Y Combinator company page, e.g. board: {ats: yc, slug: terrakotta} for
+# https://www.ycombinator.com/companies/terrakotta/jobs).
 
 
 # Focus sections: roles at these companies get their own section at the top of
@@ -231,6 +233,7 @@ Sales, go-to-market and market intelligence:
   - {name: Outreach, slugs: [outreach]}
   - {name: ZoomInfo, slugs: [zoominfo]}
   - {name: HubSpot, slugs: [hubspotjobs, hubspot]}
+  - {name: Terrakotta, board: {ats: yc, slug: terrakotta}}  # posts only on its YC page
 
 AI search visibility (GEO / AEO):
   - {name: Profound, board: {ats: ashby, slug: Profound}, careers: 'https://www.tryprofound.com/careers'}  # greenhouse 'profound' is a different company (ProFound)

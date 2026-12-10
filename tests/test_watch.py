@@ -406,3 +406,41 @@ def test_outside_us_dropped():
                               sweep=[dict(roles[1], url="u3")])
     assert "1 new match*" in text and "u2" not in text and "u3" not in text and "Weekly sweep" not in text
     assert watch.load_locations()["show_outside_us"] is False
+
+
+class _Resp:
+    def __init__(self, text, status=200):
+        self.text, self.status_code = text, status
+
+    def raise_for_status(self):
+        pass
+
+
+def test_yc_reads_embedded_data(monkeypatch):
+    import html as _html
+    import json as _json
+    data = {"props": {"company": {"name": "Terrakotta"}, "jobPostings": [
+        {"id": 94328, "title": "Head of Support", "url": "/companies/terrakotta/jobs/bJuTBEu-head-of-support",
+         "location": "Remote (US)", "salaryRange": "$150K - $190K"}]}}
+    page = f'<div data-page="{_html.escape(_json.dumps(data))}"></div>'
+    monkeypatch.setattr(watch.requests, "get", lambda *a, **k: _Resp(page))
+    jobs, name = watch.read_yc("terrakotta")
+    assert name == "Terrakotta"
+    assert jobs[0]["title"] == "Head of Support"
+    assert jobs[0]["url"] == "https://www.ycombinator.com/companies/terrakotta/jobs/bJuTBEu-head-of-support"
+    assert watch.extract_pay(jobs[0]["_src"]) == "$150K–$190K"
+    assert jobs[0]["_src"]["workplace"] == "Remote"
+
+
+def test_yc_falls_back_to_links(monkeypatch):
+    page = ('<a href="/companies/terrakotta">x</a>'
+            '<a class="t" href="/companies/terrakotta/jobs/rYDqZJs-senior-full-stack-engineer">Senior Full-Stack Engineer</a>'
+            '<a href="/companies/terrakotta/jobs/rYDqZJs-senior-full-stack-engineer">Apply</a>')
+    monkeypatch.setattr(watch.requests, "get", lambda *a, **k: _Resp(page))
+    jobs, _ = watch.read_yc("terrakotta")
+    assert [j["title"] for j in jobs] == ["Senior Full-Stack Engineer"]
+
+
+def test_terrakotta_pinned_to_yc():
+    c = next(c for c in watch.load_companies() if c["name"] == "Terrakotta")
+    assert watch.board_for(c, {}) == {"ats": "yc", "slug": "terrakotta"}
