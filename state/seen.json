@@ -449,6 +449,7 @@
   "url": "https://job-boards.greenhouse.io/calendly/jobs/8646568002"
  },
  "greenhouse:coreweave:4706080006": {
+  "closed": "2026-12-10",
   "company": "CoreWeave",
   "family": "Solution Consulting",
   "first_seen": "2026-12-02",
@@ -460,6 +461,7 @@
   "url": "https://coreweave.com/careers/job?4706080006&board=coreweave&gh_jid=4706080006"
  },
  "greenhouse:coreweave:4706082006": {
+  "closed": "2026-12-10",
   "company": "CoreWeave",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
@@ -712,6 +714,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002"
  },
  "greenhouse:datadog:7960450": {
+  "closed": "2026-12-10",
   "company": "Datadog",
   "family": "Solution Consulting",
   "first_seen": "2026-12-02",
@@ -901,6 +904,17 @@
   "tier": 3,
   "title": "Director, Solutions Architecture",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8066684"
+ },
+ "greenhouse:okta:8094082": {
+  "company": "Okta",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-10",
+  "level": "senior_manager",
+  "location": "Dublin",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solutions Engineering, Okta",
+  "url": "https://www.okta.com/company/careers/opportunity/8094082?gh_jid=8094082"
  },
  "greenhouse:okta:8176587": {
   "company": "Okta",

@@ -1,7 +1,5 @@
-Job watch, Wed Dec 9: no new matches on your list (214 boards checked)
+Job watch, Thu Dec 10: no new matches on your list (216 boards checked)
 
-_No longer listed (1):_ Director, Delivery Solutions Architects - Public Sector · Databricks
+_No longer listed (3):_ Senior Manager, Account Solutions Architecture Engaged · CoreWeave; Director, Account Solutions Architecture · CoreWeave; Senior Manager, Product Solutions Architecture · Datadog
 
-:warning: Couldn't read 3 board(s): Arctic Wolf, DoubleVerify, Sprinklr
-
-_35 companies not covered yet (listed on Mondays)._
+_37 companies not covered yet (listed on Mondays)._
