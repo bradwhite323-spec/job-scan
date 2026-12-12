@@ -1,8 +1,8 @@
-*Job watch, Fri Dec 11: 1 new match* (215 boards checked)
+*Job watch, Sat Dec 12: 1 new match* (213 boards checked)
 
-*Relocation (other US)* (1)
-• <https://jobs.ashbyhq.com/hadrian-automation/e2c30f79-6616-46a1-b650-0de2cc0695db|Director, Forward Deployed Workforce Development> · Hadrian · Los Angeles, CA (On-site) · $200K–$260K  `FDE`
+*San Francisco or New York* (1)
+• <https://jobs.ashbyhq.com/cognition/5f719618-3b50-4dc9-bccb-9d1ee5772147|Global Head of Business Value> · Cognition · San Francisco; New York City (On-site)  `SC`
 
-:warning: Couldn't read 2 board(s): Arctic Wolf, Cityblock Health
+:warning: Couldn't read 2 board(s): Hugging Face, Infleqtion
 
-_37 companies not covered yet (listed on Mondays)._
+_39 companies not covered yet (listed on Mondays)._
