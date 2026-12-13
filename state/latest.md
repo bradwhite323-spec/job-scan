@@ -1,8 +1,5 @@
-*Job watch, Sat Dec 12: 1 new match* (213 boards checked)
+Job watch, Sun Dec 13: no new matches on your list (216 boards checked)
 
-*San Francisco or New York* (1)
-• <https://jobs.ashbyhq.com/cognition/5f719618-3b50-4dc9-bccb-9d1ee5772147|Global Head of Business Value> · Cognition · San Francisco; New York City (On-site)  `SC`
+_No longer listed (1):_ Global Head of Specialist Solutions Architecture, Revenue Suite · Stripe
 
-:warning: Couldn't read 2 board(s): Hugging Face, Infleqtion
-
-_39 companies not covered yet (listed on Mondays)._
+_38 companies not covered yet (listed on Mondays)._
