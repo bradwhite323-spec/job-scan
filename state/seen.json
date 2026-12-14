@@ -665,6 +665,17 @@
   "title": "Director, Delivery Solutions Architects - Public Sector",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002"
  },
+ "greenhouse:databricks:8741936002": {
+  "company": "Databricks",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-14",
+  "level": "senior_manager",
+  "location": "Remote - India",
+  "pay": "",
+  "tier": 3,
+  "title": "Manager/Senior Manager, Forward Deployed Engineering",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
+ },
  "greenhouse:databricks:8793863002": {
   "company": "Databricks",
   "family": "Forward Deployed",
@@ -734,6 +745,17 @@
   "tier": 3,
   "title": "Senior Manager, AI Forward Deployed Engineering",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002"
+ },
+ "greenhouse:databricks:8980004002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "level": "director",
+  "location": "United States",
+  "pay": "$218K\u2013$300K",
+  "tier": 2,
+  "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
  },
  "greenhouse:datadog:7960450": {
   "closed": "2026-12-10",
@@ -981,6 +1003,17 @@
   "tier": 1,
   "title": "Director, Solution Architecture, Commercialization and Corporate systems",
   "url": "https://www.revmed.com/careers-list/?gh_jid=8207847003"
+ },
+ "greenhouse:scaleai:4713429005": {
+  "company": "Scale AI",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "level": "director",
+  "location": "Doha, Qatar ; Dubai, UAE; Riyadh, Saudia Arabia; Doha, Qatar",
+  "pay": "",
+  "tier": 2,
+  "title": "Head of Solutions Engineering, EMEA",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4713429005"
  },
  "greenhouse:scaleai:4758383005": {
   "company": "Scale AI",
@@ -1282,6 +1315,15 @@
   "title": "Solutions Engineering Director",
   "url": "https://job-boards.greenhouse.io/ispottv/jobs/4666334005"
  },
+ "sweep:https://job-boards.greenhouse.io/launchdarkly/jobs/7549517003": {
+  "company": "LaunchDarkly",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "location": "Remote - US",
+  "source": "sweep",
+  "title": "Senior Manager, Solutions Engineering (Strategic)",
+  "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7549517003"
+ },
  "sweep:https://job-boards.greenhouse.io/liberate/jobs/5078986008": {
   "company": "Liberate",
   "family": "Solution Consulting",
@@ -1354,6 +1396,15 @@
   "title": "Director of Business Value Consulting (BVC)",
   "url": "https://job-boards.greenhouse.io/roller/jobs/4840985007"
  },
+ "sweep:https://job-boards.greenhouse.io/smartbear/jobs/6514993003": {
+  "company": "SmartBear",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "location": "Somerville, MA",
+  "source": "sweep",
+  "title": "Sr Manager, Enterprise Solutions Engineering",
+  "url": "https://job-boards.greenhouse.io/smartbear/jobs/6514993003"
+ },
  "sweep:https://job-boards.greenhouse.io/snorkelai/jobs/5710174004": {
   "company": "Snorkel AI",
   "family": "Forward Deployed",
@@ -1399,6 +1450,15 @@
   "title": "Director, Solution Consulting",
   "url": "https://job-boards.greenhouse.io/zonecompanysoftwareconsultingllc/jobs/4967339008"
  },
+ "sweep:https://jobs.a16z.com/jobs/mintlify/e0176b0a-53d5-42cf-a4e8-50476c77c191--head-of-technical-support": {
+  "company": "Mintlify",
+  "family": "Product Support",
+  "first_seen": "2026-12-14",
+  "location": "San Francisco, CA",
+  "source": "sweep",
+  "title": "Head of Technical Support",
+  "url": "https://jobs.a16z.com/jobs/mintlify/e0176b0a-53d5-42cf-a4e8-50476c77c191--head-of-technical-support"
+ },
  "sweep:https://jobs.alleycorp.com/companies/viam/jobs/90695350-director-forward-deployed-engineering": {
   "company": "Viam",
   "family": "Forward Deployed",
@@ -1425,6 +1485,24 @@
   "source": "sweep",
   "title": "Director of Technical Support",
   "url": "https://ordwaylabs.com/careers/director-of-technical-support"
+ },
+ "sweep:https://remotive.com/remote/jobs/all-others/director-solutions-engineering-4471274": {
+  "company": "Turnitin",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "location": "USA only (Remote)",
+  "source": "sweep",
+  "title": "Director, Solutions Engineering",
+  "url": "https://remotive.com/remote/jobs/all-others/director-solutions-engineering-4471274"
+ },
+ "sweep:https://remotive.com/remote/jobs/product/director-solutions-engineering-6288074": {
+  "company": "Solo.io",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-14",
+  "location": "Remote - USA (Central or West US)",
+  "source": "sweep",
+  "title": "Director, Solutions Engineering",
+  "url": "https://remotive.com/remote/jobs/product/director-solutions-engineering-6288074"
  },
  "sweep:https://www.datarails.com/company/careers/4401537009/": {
   "company": "Datarails",
@@ -1461,6 +1539,15 @@
   "source": "sweep",
   "title": "Director, Support Engineering",
   "url": "https://www.sanity.io/careers/director-support-engineering"
+ },
+ "sweep:https://www.ycombinator.com/companies/aiprise/jobs/qnb8Zd2-head-of-customer-support": {
+  "company": "AiPrise",
+  "family": "Product Support",
+  "first_seen": "2026-12-14",
+  "location": "San Jose, CA",
+  "source": "sweep",
+  "title": "Head of Customer Support",
+  "url": "https://www.ycombinator.com/companies/aiprise/jobs/qnb8Zd2-head-of-customer-support"
  },
  "sweep:https://www.ycombinator.com/companies/zep-ai/jobs/mVon3qA-head-of-forward-deployed-engineering": {
   "company": "Zep AI",
