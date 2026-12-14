@@ -1,5 +1,89 @@
 {
- "items": [],
+ "items": [
+  {
+   "company": "LaunchDarkly",
+   "title": "Senior Manager, Solutions Engineering (Strategic)",
+   "url": "https://job-boards.greenhouse.io/launchdarkly/jobs/7549517003",
+   "location": "Remote - US",
+   "workplace": "Remote",
+   "family": "Solution Consulting",
+   "level": "Senior Manager",
+   "pay": "$229K–$370K (by pay zone; $229K–$314K outside major metros)",
+   "flags": [],
+   "found": "2026-12-14",
+   "focus": false
+  },
+  {
+   "company": "SmartBear",
+   "title": "Sr Manager, Enterprise Solutions Engineering",
+   "url": "https://job-boards.greenhouse.io/smartbear/jobs/6514993003",
+   "location": "Somerville, MA",
+   "workplace": "Hybrid",
+   "family": "Solution Consulting",
+   "level": "Senior Manager",
+   "pay": "",
+   "flags": [],
+   "found": "2026-12-14",
+   "focus": false
+  },
+  {
+   "company": "Turnitin",
+   "title": "Director, Solutions Engineering",
+   "url": "https://remotive.com/remote/jobs/all-others/director-solutions-engineering-4471274",
+   "location": "USA only (Remote)",
+   "workplace": "Remote",
+   "family": "Solution Consulting",
+   "level": "Director",
+   "pay": "$150K–$250K",
+   "flags": [],
+   "found": "2026-12-14",
+   "focus": false
+  },
+  {
+   "company": "Solo.io",
+   "title": "Director, Solutions Engineering",
+   "url": "https://remotive.com/remote/jobs/product/director-solutions-engineering-6288074",
+   "location": "Remote - USA (Central or West US)",
+   "workplace": "Remote",
+   "family": "Solution Consulting",
+   "level": "Director",
+   "pay": "",
+   "flags": [
+    "asks for Central or West US location"
+   ],
+   "found": "2026-12-14",
+   "focus": false
+  },
+  {
+   "company": "Mintlify",
+   "title": "Head of Technical Support",
+   "url": "https://jobs.a16z.com/jobs/mintlify/e0176b0a-53d5-42cf-a4e8-50476c77c191--head-of-technical-support",
+   "location": "San Francisco, CA",
+   "workplace": "On-site",
+   "family": "Product Support",
+   "level": "Director",
+   "pay": "$185K–$225K",
+   "flags": [
+    "in office 5 days a week"
+   ],
+   "found": "2026-12-14",
+   "focus": false
+  },
+  {
+   "company": "AiPrise",
+   "title": "Head of Customer Support",
+   "url": "https://www.ycombinator.com/companies/aiprise/jobs/qnb8Zd2-head-of-customer-support",
+   "location": "San Jose, CA",
+   "workplace": "On-site",
+   "family": "Product Support",
+   "level": "Director",
+   "pay": "$175K–$225K",
+   "flags": [],
+   "found": "2026-12-14",
+   "focus": false
+  }
+ ],
  "last_posted": "2026-12-13",
- "suggest_add": []
+ "suggest_add": [],
+ "updated": "2026-12-14"
 }
