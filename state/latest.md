@@ -1,6 +1,5 @@
-*Job watch, Tue Dec 15: 1 new match* (216 boards checked)
+Job watch, Wed Dec 16: no new matches on your list (216 boards checked)
 
-*Relocation (other US)* (1)
-• <https://stripe.com/jobs/search?gh_jid=8024026|Global Head of Specialist Solutions Architecture, Money Management> · Stripe · USA  `SC`
+_No longer listed (2):_ Director, Solutions Architecture · Coursera; Senior Manager, Solution Engineering · Gong
 
 _38 companies not covered yet (listed on Mondays)._

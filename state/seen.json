@@ -494,6 +494,7 @@
   "url": "https://coreweave.com/careers/job?4706082006&board=coreweave&gh_jid=4706082006"
  },
  "greenhouse:coursera:6265571004": {
+  "closed": "2026-12-16",
   "company": "Coursera",
   "family": "Solution Consulting",
   "first_seen": "2026-11-20",
@@ -866,6 +867,7 @@
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002"
  },
  "greenhouse:gongio:4697442006": {
+  "closed": "2026-12-16",
   "company": "Gong",
   "family": "Solution Consulting",
   "first_seen": "2026-12-02",
@@ -1120,6 +1122,17 @@
   "tier": 2,
   "title": "Senior Manager Forward Deployed AI Engineer",
   "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8401303"
+ },
+ "greenhouse:toast:8464992": {
+  "company": "Toast",
+  "family": "Product Support",
+  "first_seen": "2026-12-16",
+  "level": "senior_manager",
+  "location": "Dublin, Ireland",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Customer Care - Enterprise",
+  "url": "https://careers.toasttab.com/jobs?gh_jid=8464992"
  },
  "greenhouse:vercel:5979111004": {
   "closed": "2026-11-19",
