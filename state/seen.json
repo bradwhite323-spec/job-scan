@@ -76,6 +76,7 @@
   "url": "https://jobs.ashbyhq.com/clickhouse/36597a97-9da9-4371-b650-082643860b1c"
  },
  "ashby:cognition:5f719618-3b50-4dc9-bccb-9d1ee5772147": {
+  "closed": "2026-12-17",
   "company": "Cognition",
   "family": "Solution Consulting",
   "first_seen": "2026-12-12",
@@ -392,6 +393,17 @@
   "tier": 0,
   "title": "Head of Solution Consulting, Crypto",
   "url": "https://jobs.ashbyhq.com/socure/359ff16b-faa4-4db0-b165-5a09b79c5da4"
+ },
+ "ashby:socure:95f73fc1-e123-4b19-8648-6ee4b7eea174": {
+  "company": "Socure",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-17",
+  "level": "director",
+  "location": "Hub - New York; Hub - San Francisco; Hub - Miami; Hub - Washington DC; Hub - Seattle",
+  "pay": "$220K\u2013$290K",
+  "tier": 1,
+  "title": "Head of Solution Consulting, Channel",
+  "url": "https://jobs.ashbyhq.com/socure/95f73fc1-e123-4b19-8648-6ee4b7eea174"
  },
  "ashby:socure:d370b995-9cc0-4e70-964b-d5278af5ea41": {
   "company": "Socure",
@@ -747,6 +759,17 @@
   "title": "Senior Manager, AI Forward Deployed Engineering",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002"
  },
+ "greenhouse:databricks:8979890002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-17",
+  "level": "senior_manager",
+  "location": "London, United Kingdom",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - CustomerLake",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002"
+ },
  "greenhouse:databricks:8980004002": {
   "company": "Databricks",
   "family": "Solution Consulting",
@@ -757,6 +780,39 @@
   "tier": 2,
   "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+ },
+ "greenhouse:databricks:8990273002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-17",
+  "level": "senior_manager",
+  "location": "Paris, France",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - CustomerLake",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002"
+ },
+ "greenhouse:databricks:8990280002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-17",
+  "level": "senior_manager",
+  "location": "Amsterdam, Netherlands",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - CustomerLake",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002"
+ },
+ "greenhouse:databricks:8990283002": {
+  "company": "Databricks",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-17",
+  "level": "senior_manager",
+  "location": "Berlin, Germany; Munich, Germany",
+  "pay": "",
+  "tier": 3,
+  "title": "Sr. Manager, Field Engineering - CustomerLake",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002"
  },
  "greenhouse:datadog:7960450": {
   "closed": "2026-12-10",
