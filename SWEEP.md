@@ -138,10 +138,9 @@ verified roles there instead.
 ## 6. Start the daily run
 
 After a successful push, start the `Job watch` workflow yourself so the roles
-post right away instead of waiting on GitHub's schedule (which sometimes skips
-runs): `actions_run_trigger` with method `run_workflow`, workflow
-`jobwatch.yml`, ref `main`. That run posts the digest; the scheduled runs later
-that day see it already ran and skip, so nothing posts twice. Then check
+post right away (the workflow has no GitHub schedule): `actions_run_trigger` with method `run_workflow`, workflow
+`jobwatch.yml`, ref `main`. That run posts the digest; the daily scheduled
+tasks at 6:40am and 8:40am see it already ran and skip, so nothing posts twice. Then check
 `actions_list` (`list_workflow_runs` for `jobwatch.yml`) once or twice over the
 next few minutes and report whether the run succeeded. Skip this step if the
 push failed.

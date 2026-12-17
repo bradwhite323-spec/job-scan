@@ -50,8 +50,8 @@ companies it couldn't find a board for. After that you only get new postings.
    variables → Actions → New repository secret*. Use the name
    `SLACK_WEBHOOK_URL` and paste the URL.
 4. **Run it once by hand.** Open *Actions → Job watch → Run workflow*. The
-   first run takes a few minutes while it finds every board. After that it
-   runs daily at 6:43am Mountain time.
+   first run takes a few minutes while it finds every board. After that,
+   Claude scheduled tasks start it daily (see *Schedule* below).
 
 ## Adjusting it
 
@@ -74,9 +74,13 @@ companies it couldn't find a board for. After that you only get new postings.
 - **Quiet days:** by default you get a short "no new matches" message each day,
   which confirms the job ran. To skip those, add a repository variable
   `POST_WHEN_EMPTY` set to `false`.
-- **Schedule:** change the `cron` lines in `.github/workflows/jobwatch.yml`.
-  The times are in UTC. The second line is a backup in case GitHub skips the
-  first; a scheduled run that finds today's digest already posted exits early.
+- **Schedule:** two Claude scheduled tasks start the workflow, because GitHub's
+  own schedule ran many hours late. "Daily job watch" starts it at 6:40am
+  Mountain, and "Daily job watch backup" checks at 8:40am and starts it if no
+  run has succeeded since 5am. On Mondays the weekly sweep starts it. Change
+  the times in the Claude scheduled tasks, not in this repo.
+- **What counts as new:** there is no date cutoff. Each run posts every matching
+  role that's live when it runs and wasn't there on an earlier run.
 - **Re-find all boards:** run the workflow by hand with *Re-find every
   company's job board* ticked.
 
