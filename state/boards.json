@@ -151,9 +151,13 @@
   "via": "careers page"
  },
  "Arctic Wolf": {
-  "ats": null,
-  "error": "workday:https://arcticwolf.wd1.myworkdayjobs.com/External HTTPError",
-  "tried": "2026-12-17"
+  "ats": "workday",
+  "board_name": null,
+  "broken": "2026-12-18",
+  "found": "2026-12-18",
+  "jobs": 30,
+  "slug": "https://arcticwolf.wd1.myworkdayjobs.com/External",
+  "via": "careers page"
  },
  "Asana": {
   "ats": "greenhouse",
@@ -216,6 +220,7 @@
  "Birdeye": {
   "ats": "rippling",
   "board_name": null,
+  "broken": "2026-12-18",
   "found": "2026-12-05",
   "jobs": 50,
   "slug": "birdeye-inc",
@@ -242,7 +247,7 @@
  "Booz Allen Hamilton": {
   "ats": null,
   "error": "workday:https://bah.wd1.myworkdayjobs.com/BAH_Jobs HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Botify": {
   "ats": null,
@@ -327,7 +332,7 @@
  "Chronosphere": {
   "ats": null,
   "error": "workday:https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Ciena": {
   "ats": null,
@@ -336,7 +341,7 @@
  "Cityblock Health": {
   "ats": null,
   "error": "workday:https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Clay": {
   "ats": "recruitee",
@@ -412,6 +417,7 @@
  "Conductor": {
   "ats": "rippling",
   "board_name": null,
+  "broken": "2026-12-18",
   "found": "2026-12-05",
   "jobs": 14,
   "slug": "conductor",
@@ -478,6 +484,7 @@
  "D-Wave": {
   "ats": "rippling",
   "board_name": null,
+  "broken": "2026-12-18",
   "found": "2026-11-15",
   "jobs": 57,
   "slug": "d-wave-quantum",
@@ -670,7 +677,7 @@
  "Genesys": {
   "ats": null,
   "error": "workday:https://genesys.wd1.myworkdayjobs.com/Genesys HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "GitLab": {
   "ats": "greenhouse",
@@ -866,11 +873,9 @@
  "Infleqtion": {
   "ats": "workable",
   "board_name": "Infleqtion",
-  "broken": "2026-12-17",
-  "found": "2026-12-15",
-  "jobs": 91,
-  "slug": "coldquanta",
-  "via": "careers page"
+  "found": "2026-12-18",
+  "jobs": 90,
+  "slug": "infleqtion"
  },
  "Insilico Medicine": {
   "ats": null,
@@ -1278,7 +1283,7 @@
  "Promptwatch": {
   "ats": null,
   "error": "recruitee:promptwatch HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "PsiQuantum": {
   "ats": "greenhouse",
@@ -1355,7 +1360,7 @@
  "Reputation": {
   "ats": null,
   "error": "recruitee:reputation HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Retool": {
   "ats": "gem",
@@ -1408,6 +1413,7 @@
  "Root Insurance": {
   "ats": "rippling",
   "board_name": null,
+  "broken": "2026-12-18",
   "found": "2026-11-15",
   "jobs": 24,
   "slug": "joinroot",
@@ -1573,7 +1579,7 @@
  "Sprinklr": {
   "ats": null,
   "error": "workday:https://sprinklr.wd1.myworkdayjobs.com/careers HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Sprout Social": {
   "ats": "greenhouse",
@@ -1707,7 +1713,7 @@
  "Vantage Data Centers": {
   "ats": null,
   "error": "workday:https://vantagedc.wd1.myworkdayjobs.com/Vantage HTTPError",
-  "tried": "2026-12-17"
+  "tried": "2026-12-18"
  },
  "Vercel": {
   "ats": "greenhouse",
@@ -1788,9 +1794,13 @@
   "slug": "zapier"
  },
  "Zendesk": {
-  "ats": null,
-  "error": "workday:https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk HTTPError",
-  "tried": "2026-12-17"
+  "ats": "workday",
+  "board_name": null,
+  "broken": "2026-12-18",
+  "found": "2026-12-18",
+  "jobs": 73,
+  "slug": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+  "via": "careers page"
  },
  "Zocdoc": {
   "ats": "greenhouse",

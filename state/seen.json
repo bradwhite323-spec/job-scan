@@ -257,7 +257,6 @@
   "url": "https://jobs.ashbyhq.com/hadrian-automation/3dbea2da-8e23-4f0c-baff-9a4cf6268e95"
  },
  "ashby:hadrian-automation:64b210f6-83f4-42d6-ba48-98df7c0cdf8c": {
-  "closed": "2026-11-24",
   "company": "Hadrian",
   "family": "Forward Deployed",
   "first_seen": "2026-11-04",
@@ -319,6 +318,7 @@
   "url": "https://jobs.ashbyhq.com/openai/deacd43e-9c1b-467c-96e2-11f4f6bdb139"
  },
  "ashby:semgrep:f789bb11-98cd-4cb9-ba67-84c5435724d0": {
+  "closed": "2026-12-18",
   "company": "Semgrep",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
