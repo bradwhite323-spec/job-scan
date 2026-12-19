@@ -43,6 +43,7 @@
   "url": "https://jobs.ashbyhq.com/airwallex/9be80f34-ec89-4e60-934a-ab25fc54952b"
  },
  "ashby:apollo:2b269875-47ec-4b7a-ad00-10a4ba07eb1a": {
+  "closed": "2026-12-19",
   "company": "Apollo.io",
   "family": "Solution Consulting",
   "first_seen": "2026-12-04",
@@ -679,6 +680,7 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002"
  },
  "greenhouse:databricks:8741936002": {
+  "closed": "2026-12-19",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-14",
@@ -1094,6 +1096,7 @@
   "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8414683"
  },
  "greenhouse:stripe:7523947": {
+  "closed": "2026-12-19",
   "company": "Stripe",
   "family": "Solution Consulting",
   "first_seen": "2026-11-04",
@@ -1157,6 +1160,17 @@
   "title": "Head of Strategic Accounts, Solutions Architecture",
   "url": "https://stripe.com/jobs/search?gh_jid=8361184"
  },
+ "greenhouse:stripe:8467511": {
+  "company": "Stripe",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-19",
+  "level": "director",
+  "location": "USA",
+  "pay": "",
+  "tier": 2,
+  "title": "Head of Specialist Solutions Architecture, Revenue Suite (Billing)",
+  "url": "https://stripe.com/jobs/search?gh_jid=8467511"
+ },
  "greenhouse:talkdesk2:8234123": {
   "company": "Talkdesk",
   "family": "Solution Consulting",
@@ -1178,6 +1192,17 @@
   "tier": 2,
   "title": "Senior Manager Forward Deployed AI Engineer",
   "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8401303"
+ },
+ "greenhouse:talkdesk2:8495187": {
+  "company": "Talkdesk",
+  "family": "Product Support",
+  "first_seen": "2026-12-19",
+  "level": "senior_manager",
+  "location": "Salt Lake City",
+  "pay": "$105K\u2013$131K",
+  "tier": 2,
+  "title": "Senior Manager, Support Escalations",
+  "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8495187"
  },
  "greenhouse:toast:8464992": {
   "company": "Toast",
