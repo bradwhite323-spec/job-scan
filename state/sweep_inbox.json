@@ -1,5 +1,59 @@
 {
- "items": [],
+ "items": [
+  {
+   "company": "Tekna (Re:Build)",
+   "title": "Director - Forward Deployed Engineering",
+   "url": "https://www.purpose.jobs/discover/companies/tekna/jobs/93573506-director-forward-deployed-engineering",
+   "location": "United States - Remote",
+   "workplace": "Remote",
+   "family": "Forward Deployed",
+   "level": "Director",
+   "pay": "",
+   "flags": [],
+   "found": "2026-12-21",
+   "focus": false
+  },
+  {
+   "company": "AssetWatch",
+   "title": "Director of Customer Support",
+   "url": "https://www.usaremotejobs.app/job/assetwatch-director-of-customer-support-remote",
+   "location": "United States (Remote)",
+   "workplace": "Remote",
+   "family": "Product Support",
+   "level": "Director",
+   "pay": "$146K–$183K",
+   "flags": [],
+   "found": "2026-12-21",
+   "focus": false
+  },
+  {
+   "company": "Reacher",
+   "title": "Head of Customer Support",
+   "url": "https://dynamitejobs.com/company/reacher/remote-job/head-of-customer-support",
+   "location": "United States (Remote)",
+   "workplace": "Remote",
+   "family": "Product Support",
+   "level": "Director",
+   "pay": "",
+   "flags": [],
+   "found": "2026-12-21",
+   "focus": false
+  },
+  {
+   "company": "Pantheon",
+   "title": "Senior Manager, Technical Support Engineering",
+   "url": "https://remotive.com/remote/jobs/customer-service/senior-manager-technical-support-engineering-6243747",
+   "location": "USA only (Remote)",
+   "workplace": "Remote",
+   "family": "Product Support",
+   "level": "Senior Manager",
+   "pay": "$147.7K–$205.5K",
+   "flags": [],
+   "found": "2026-12-21",
+   "focus": false
+  }
+ ],
  "last_posted": "2026-12-20",
- "suggest_add": []
+ "suggest_add": [],
+ "updated": "2026-12-21"
 }
