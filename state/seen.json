@@ -680,7 +680,6 @@
   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002"
  },
  "greenhouse:databricks:8741936002": {
-  "closed": "2026-12-19",
   "company": "Databricks",
   "family": "Forward Deployed",
   "first_seen": "2026-12-14",
@@ -1009,6 +1008,17 @@
   "title": "Director, Solutions Architecture",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8066684"
  },
+ "greenhouse:mongodb:8500534": {
+  "company": "MongoDB",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-21",
+  "level": "senior_manager",
+  "location": "Singapore",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solutions Architecture",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8500534"
+ },
  "greenhouse:okta:8094082": {
   "company": "Okta",
   "family": "Solution Consulting",
@@ -1301,6 +1311,15 @@
   "source": "sweep",
   "title": "Head of Forward Deployed Engineering",
   "url": "https://careers-page.com/cyrad/job/3W79W7WV"
+ },
+ "sweep:https://dynamitejobs.com/company/reacher/remote-job/head-of-customer-support": {
+  "company": "Reacher",
+  "family": "Product Support",
+  "first_seen": "2026-12-21",
+  "location": "United States (Remote)",
+  "source": "sweep",
+  "title": "Head of Customer Support",
+  "url": "https://dynamitejobs.com/company/reacher/remote-job/head-of-customer-support"
  },
  "sweep:https://job-boards.greenhouse.io/afresh/jobs/5486194004": {
   "company": "Afresh",
@@ -1600,6 +1619,15 @@
   "title": "Director, Solutions Engineering",
   "url": "https://remotive.com/remote/jobs/all-others/director-solutions-engineering-4471274"
  },
+ "sweep:https://remotive.com/remote/jobs/customer-service/senior-manager-technical-support-engineering-6243747": {
+  "company": "Pantheon",
+  "family": "Product Support",
+  "first_seen": "2026-12-21",
+  "location": "USA only (Remote)",
+  "source": "sweep",
+  "title": "Senior Manager, Technical Support Engineering",
+  "url": "https://remotive.com/remote/jobs/customer-service/senior-manager-technical-support-engineering-6243747"
+ },
  "sweep:https://remotive.com/remote/jobs/product/director-solutions-engineering-6288074": {
   "company": "Solo.io",
   "family": "Solution Consulting",
@@ -1627,6 +1655,15 @@
   "title": "Director of Value Engineering",
   "url": "https://www.getmaintainx.com/jobs/director-of-value-engineering-dced63aa"
  },
+ "sweep:https://www.purpose.jobs/discover/companies/tekna/jobs/93573506-director-forward-deployed-engineering": {
+  "company": "Tekna (Re:Build)",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-21",
+  "location": "United States - Remote",
+  "source": "sweep",
+  "title": "Director - Forward Deployed Engineering",
+  "url": "https://www.purpose.jobs/discover/companies/tekna/jobs/93573506-director-forward-deployed-engineering"
+ },
  "sweep:https://www.sanity.io/careers/director-of-solutions-engineering-presales": {
   "company": "Sanity",
   "family": "Solution Consulting",
@@ -1644,6 +1681,15 @@
   "source": "sweep",
   "title": "Director, Support Engineering",
   "url": "https://www.sanity.io/careers/director-support-engineering"
+ },
+ "sweep:https://www.usaremotejobs.app/job/assetwatch-director-of-customer-support-remote": {
+  "company": "AssetWatch",
+  "family": "Product Support",
+  "first_seen": "2026-12-21",
+  "location": "United States (Remote)",
+  "source": "sweep",
+  "title": "Director of Customer Support",
+  "url": "https://www.usaremotejobs.app/job/assetwatch-director-of-customer-support-remote"
  },
  "sweep:https://www.ycombinator.com/companies/aiprise/jobs/qnb8Zd2-head-of-customer-support": {
   "company": "AiPrise",
