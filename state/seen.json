@@ -76,6 +76,17 @@
   "title": "Director of Solutions Architecture-India/ASEAN",
   "url": "https://jobs.ashbyhq.com/clickhouse/36597a97-9da9-4371-b650-082643860b1c"
  },
+ "ashby:clickhouse:b3e1ff90-2e09-4dce-a426-d60c72f564c4": {
+  "company": "ClickHouse",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-23",
+  "level": "senior_manager",
+  "location": "France",
+  "pay": "",
+  "tier": 3,
+  "title": "Senior Manager, Solution Architecture - SEMEA and Israel",
+  "url": "https://jobs.ashbyhq.com/clickhouse/b3e1ff90-2e09-4dce-a426-d60c72f564c4"
+ },
  "ashby:cognition:5f719618-3b50-4dc9-bccb-9d1ee5772147": {
   "closed": "2026-12-17",
   "company": "Cognition",
@@ -914,6 +925,7 @@
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8886626002"
  },
  "greenhouse:gitlab:8944779002": {
+  "closed": "2026-12-23",
   "company": "GitLab",
   "family": "Product Support",
   "first_seen": "2026-12-02",
