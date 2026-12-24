@@ -1,7 +1,7 @@
-Job watch, Wed Dec 23: no new matches on your list (212 boards checked)
+Job watch, Thu Dec 24: no new matches on your list (211 boards checked)
 
-_No longer listed (1):_ Sr. Manager, Support Engineering (Public Sector) · GitLab
+_No longer listed (1):_ Senior Manager, Solution Architecture - NEMEA · ClickHouse
 
-:warning: Couldn't read 4 board(s): Arctic Wolf, Birdeye, Cityblock Health, Rippling
+:warning: Couldn't read 5 board(s): Birdeye, Coursera, DoubleVerify, Genesys, Rippling
 
 _38 companies not covered yet (listed on Mondays)._
