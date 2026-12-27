@@ -1,5 +1,5 @@
-Job watch, Sat Dec 26: no new matches on your list (207 boards checked)
+Job watch, Sun Dec 27: no new matches on your list (208 boards checked)
 
-:warning: Couldn't read 5 board(s): Birdeye, Cityblock Health, Hugging Face, Infleqtion, Rippling
+:warning: Couldn't read 5 board(s): Arctic Wolf, Birdeye, Hugging Face, Rippling, Zendesk
 
-_42 companies not covered yet (listed on Mondays)._
+_41 companies not covered yet (listed on Mondays)._

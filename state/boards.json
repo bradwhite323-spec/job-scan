@@ -19,7 +19,7 @@
  },
  "Abnormal Security": {
   "ats": null,
-  "tried": "2026-12-20"
+  "tried": "2026-12-27"
  },
  "Abridge": {
   "ats": "ashby",
@@ -151,9 +151,13 @@
   "via": "careers page"
  },
  "Arctic Wolf": {
-  "ats": null,
-  "error": "workday:https://arcticwolf.wd1.myworkdayjobs.com/External HTTPError",
-  "tried": "2026-12-26"
+  "ats": "workday",
+  "board_name": null,
+  "broken": "2026-12-27",
+  "found": "2026-12-27",
+  "jobs": 29,
+  "slug": "https://arcticwolf.wd1.myworkdayjobs.com/External",
+  "via": "careers page"
  },
  "Asana": {
   "ats": "greenhouse",
@@ -183,7 +187,8 @@
  },
  "Audiense": {
   "ats": null,
-  "tried": "2026-12-20"
+  "error": "workable:audiense HTTPError",
+  "tried": "2026-12-27"
  },
  "Axonius": {
   "ats": "greenhouse",
@@ -216,7 +221,7 @@
  "Birdeye": {
   "ats": "rippling",
   "board_name": null,
-  "broken": "2026-12-26",
+  "broken": "2026-12-27",
   "found": "2026-12-05",
   "jobs": 50,
   "slug": "birdeye-inc",
@@ -243,7 +248,7 @@
  "Booz Allen Hamilton": {
   "ats": null,
   "error": "workday:https://bah.wd1.myworkdayjobs.com/BAH_Jobs HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Botify": {
   "ats": null,
@@ -252,8 +257,7 @@
  },
  "Brand24": {
   "ats": null,
-  "error": "workable:brand24 HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Brex": {
   "ats": "greenhouse",
@@ -329,20 +333,16 @@
  "Chronosphere": {
   "ats": null,
   "error": "workday:https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Ciena": {
   "ats": null,
   "tried": "2026-12-04"
  },
  "Cityblock Health": {
-  "ats": "workday",
-  "board_name": null,
-  "broken": "2026-12-26",
-  "found": "2026-12-26",
-  "jobs": 6,
-  "slug": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite",
-  "via": "careers page"
+  "ats": null,
+  "error": "workday:https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite HTTPError",
+  "tried": "2026-12-27"
  },
  "Clay": {
   "ats": "recruitee",
@@ -418,7 +418,7 @@
  "Conductor": {
   "ats": null,
   "error": "rippling:conductor HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Confluent": {
   "ats": null,
@@ -469,7 +469,7 @@
  },
  "Cyabra": {
   "ats": null,
-  "tried": "2026-12-20"
+  "tried": "2026-12-27"
  },
  "Cyera": {
   "ats": null,
@@ -478,7 +478,7 @@
  "D-Wave": {
   "ats": null,
   "error": "rippling:d-wave-quantum HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Databricks": {
   "ats": "greenhouse",
@@ -535,9 +535,12 @@
   "slug": "discord"
  },
  "DoubleVerify": {
-  "ats": null,
-  "error": "workday:https://doubleverify.wd5.myworkdayjobs.com/DV_Careers HTTPError",
-  "tried": "2026-12-26"
+  "ats": "workday",
+  "board_name": null,
+  "found": "2026-12-27",
+  "jobs": 24,
+  "slug": "https://doubleverify.wd5.myworkdayjobs.com/DV_Careers",
+  "via": "careers page"
  },
  "Dow Jones": {
   "ats": null,
@@ -667,7 +670,7 @@
  "Genesys": {
   "ats": null,
   "error": "workday:https://genesys.wd1.myworkdayjobs.com/Genesys HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "GitLab": {
   "ats": "greenhouse",
@@ -713,7 +716,7 @@
  },
  "Graphika": {
   "ats": null,
-  "tried": "2026-12-20"
+  "tried": "2026-12-27"
  },
  "Grow Therapy": {
   "ats": "ashby",
@@ -831,9 +834,9 @@
  "Hugging Face": {
   "ats": "workable",
   "board_name": "Hugging Face",
-  "broken": "2026-12-26",
-  "found": "2026-12-22",
-  "jobs": 5,
+  "broken": "2026-12-27",
+  "found": "2026-12-27",
+  "jobs": 7,
   "slug": "huggingface"
  },
  "Huntress": {
@@ -862,12 +865,9 @@
   "slug": "includedhealth"
  },
  "Infleqtion": {
-  "ats": "workable",
-  "board_name": "Infleqtion",
-  "broken": "2026-12-26",
-  "found": "2026-12-22",
-  "jobs": 90,
-  "slug": "infleqtion"
+  "ats": null,
+  "error": "workable:infleqtion HTTPError",
+  "tried": "2026-12-27"
  },
  "Insilico Medicine": {
   "ats": null,
@@ -993,7 +993,7 @@
  },
  "Logically": {
   "ats": null,
-  "tried": "2026-12-20"
+  "tried": "2026-12-27"
  },
  "Lyra Health": {
   "ats": "lever",
@@ -1259,7 +1259,7 @@
  },
  "ProRata": {
   "ats": null,
-  "tried": "2026-12-20"
+  "tried": "2026-12-27"
  },
  "Procore": {
   "ats": null,
@@ -1275,7 +1275,7 @@
  "Promptwatch": {
   "ats": null,
   "error": "recruitee:promptwatch HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "PsiQuantum": {
   "ats": "greenhouse",
@@ -1352,12 +1352,12 @@
  "Reputation": {
   "ats": null,
   "error": "workable:reputationcom HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Retool": {
   "ats": null,
   "error": "gem:retool HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Revolution Medicines": {
   "ats": "greenhouse",
@@ -1402,7 +1402,7 @@
  "Root Insurance": {
   "ats": null,
   "error": "rippling:joinroot HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Rula": {
   "ats": "ashby",
@@ -1564,7 +1564,7 @@
  "Sprinklr": {
   "ats": null,
   "error": "workday:https://sprinklr.wd1.myworkdayjobs.com/careers HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Sprout Social": {
   "ats": "greenhouse",
@@ -1698,7 +1698,7 @@
  "Vantage Data Centers": {
   "ats": null,
   "error": "workday:https://vantagedc.wd1.myworkdayjobs.com/Vantage HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Vercel": {
   "ats": "greenhouse",
@@ -1769,8 +1769,7 @@
  },
  "YouScan": {
   "ats": null,
-  "error": "workable:youscan HTTPError",
-  "tried": "2026-12-26"
+  "tried": "2026-12-27"
  },
  "Zapier": {
   "ats": "ashby",
@@ -1780,9 +1779,13 @@
   "slug": "zapier"
  },
  "Zendesk": {
-  "ats": null,
-  "error": "workday:https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk HTTPError",
-  "tried": "2026-12-26"
+  "ats": "workday",
+  "board_name": null,
+  "broken": "2026-12-27",
+  "found": "2026-12-27",
+  "jobs": 74,
+  "slug": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk",
+  "via": "careers page"
  },
  "Zocdoc": {
   "ats": "greenhouse",
