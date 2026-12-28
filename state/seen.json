@@ -1606,6 +1606,15 @@
   "title": "Director, Forward Deployed Engineering",
   "url": "https://jobs.alleycorp.com/companies/viam/jobs/90695350-director-forward-deployed-engineering"
  },
+ "sweep:https://jobs.generalcatalyst.com/companies/amperity/jobs/103318983-senior-manager-forward-deployed-engineering": {
+  "company": "Amperity",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-28",
+  "location": "New York, NY or Seattle, WA",
+  "source": "sweep",
+  "title": "Senior Manager, Forward Deployed Engineering",
+  "url": "https://jobs.generalcatalyst.com/companies/amperity/jobs/103318983-senior-manager-forward-deployed-engineering"
+ },
  "sweep:https://jobs.lever.co/saviynt/0c489e94-1fb8-4f7d-bd61-c9ddc5fcc38e": {
   "company": "Saviynt",
   "family": "Solution Consulting",
@@ -1623,6 +1632,33 @@
   "source": "sweep",
   "title": "Director of Technical Support",
   "url": "https://ordwaylabs.com/careers/director-of-technical-support"
+ },
+ "sweep:https://remotejobs.jobboardly.com/jobs/director-of-forward-deployed-engineering-e1c31329": {
+  "company": "AirOps",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-28",
+  "location": "United States (Remote)",
+  "source": "sweep",
+  "title": "Director of Forward Deployed Engineering",
+  "url": "https://remotejobs.jobboardly.com/jobs/director-of-forward-deployed-engineering-e1c31329"
+ },
+ "sweep:https://remotejobs.org/remote-jobs/director-forward-deployed-engineering-afresh": {
+  "company": "Afresh",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-28",
+  "location": "San Francisco, CA (hybrid, 3 days/week); remote allowed in listed states incl. CO",
+  "source": "sweep",
+  "title": "Director, Forward Deployed Engineering",
+  "url": "https://remotejobs.org/remote-jobs/director-forward-deployed-engineering-afresh"
+ },
+ "sweep:https://remotive.com/remote/jobs/all-others/director-of-solutions-engineering-4615171": {
+  "company": "AutoRABIT",
+  "family": "Solution Consulting",
+  "first_seen": "2026-12-28",
+  "location": "Remote - USA only",
+  "source": "sweep",
+  "title": "Director of Solutions Engineering",
+  "url": "https://remotive.com/remote/jobs/all-others/director-of-solutions-engineering-4615171"
  },
  "sweep:https://remotive.com/remote/jobs/all-others/director-solutions-engineering-4471274": {
   "company": "Turnitin",
@@ -1650,6 +1686,15 @@
   "source": "sweep",
   "title": "Director, Solutions Engineering",
   "url": "https://remotive.com/remote/jobs/product/director-solutions-engineering-6288074"
+ },
+ "sweep:https://remotive.com/remote/jobs/software-development/director-forward-deployed-engineering-6304333": {
+  "company": "Nimble Gravity",
+  "family": "Forward Deployed",
+  "first_seen": "2026-12-28",
+  "location": "Remote - USA only",
+  "source": "sweep",
+  "title": "Director, Forward Deployed Engineering",
+  "url": "https://remotive.com/remote/jobs/software-development/director-forward-deployed-engineering-6304333"
  },
  "sweep:https://www.datarails.com/company/careers/4401537009/": {
   "company": "Datarails",
