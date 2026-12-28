@@ -1,5 +1,72 @@
 {
- "items": [],
+ "items": [
+  {
+   "company": "AirOps",
+   "title": "Director of Forward Deployed Engineering",
+   "url": "https://remotejobs.jobboardly.com/jobs/director-of-forward-deployed-engineering-e1c31329",
+   "location": "United States (Remote)",
+   "workplace": "Remote",
+   "family": "Forward Deployed",
+   "level": "Director",
+   "pay": "",
+   "flags": [],
+   "found": "2026-12-28",
+   "focus": true
+  },
+  {
+   "company": "Nimble Gravity",
+   "title": "Director, Forward Deployed Engineering",
+   "url": "https://remotive.com/remote/jobs/software-development/director-forward-deployed-engineering-6304333",
+   "location": "Remote - USA only",
+   "workplace": "Remote",
+   "family": "Forward Deployed",
+   "level": "Director",
+   "pay": "",
+   "flags": [],
+   "found": "2026-12-28",
+   "focus": false
+  },
+  {
+   "company": "Afresh",
+   "title": "Director, Forward Deployed Engineering",
+   "url": "https://remotejobs.org/remote-jobs/director-forward-deployed-engineering-afresh",
+   "location": "San Francisco, CA (hybrid, 3 days/week); remote allowed in listed states incl. CO",
+   "workplace": "Hybrid",
+   "family": "Forward Deployed",
+   "level": "Director",
+   "pay": "$227K–$340K",
+   "flags": [],
+   "found": "2026-12-28",
+   "focus": false
+  },
+  {
+   "company": "AutoRABIT",
+   "title": "Director of Solutions Engineering",
+   "url": "https://remotive.com/remote/jobs/all-others/director-of-solutions-engineering-4615171",
+   "location": "Remote - USA only",
+   "workplace": "Remote",
+   "family": "Solution Consulting",
+   "level": "Director",
+   "pay": "$200K–$220K",
+   "flags": [],
+   "found": "2026-12-28",
+   "focus": false
+  },
+  {
+   "company": "Amperity",
+   "title": "Senior Manager, Forward Deployed Engineering",
+   "url": "https://jobs.generalcatalyst.com/companies/amperity/jobs/103318983-senior-manager-forward-deployed-engineering",
+   "location": "New York, NY or Seattle, WA",
+   "workplace": "Hybrid",
+   "family": "Forward Deployed",
+   "level": "Senior Manager",
+   "pay": "$163K–$210K",
+   "flags": [],
+   "found": "2026-12-28",
+   "focus": false
+  }
+ ],
  "last_posted": "2026-12-27",
- "suggest_add": []
+ "suggest_add": [],
+ "updated": "2026-12-28"
 }
